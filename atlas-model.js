@@ -24,6 +24,7 @@ function create(data){
   function recordingIds(n){
     if(n.type==='episode')return n.recordingIds;
     const ids=new Set(n.appearances);
+    for(const ep of episodes)if(ep.guestIds.includes(n.id))for(const id of ep.recordingIds)if(recordings[id]?.role==='guest')ids.add(id);
     for(const ep of episodes)if(ep.focusIds.includes(n.id)&&n.type!=='artist')for(const id of ep.recordingIds)ids.add(id);
     return [...ids];
   }

@@ -224,3 +224,5 @@ footer a:hover { color: #e2eaf2; }
 }
 @media (max-width: 360px) { header { gap: 15px; padding: 0 16px; } .brand { font-size: 27px; } .legend { gap: 11px; } .legend span::after { font-size: 6px; margin-left: 5px; } }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+.proof{padding:10px 0;border-bottom:1px solid #27313b}.proof .network-row{padding:2px 0}.proof p,.proof small,.audio-source{font-size:12px;line-height:1.55;color:#aabaca}.proof strong{font-size:14px}.proof a,.section>a,.audio-source a{color:#d8be86;text-decoration:underline;text-underline-offset:3px}.audio-source{display:block;margin-top:8px}.trail-back{color:#c6ae80;padding:8px 0;margin-bottom:12px;font-size:12px}

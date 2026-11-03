@@ -59,7 +59,7 @@ test('researched geography retains precision, evidence and unresolved cases',()=
   assert.equal(graph.byId['FOG Japan-13'].location.precision,'country');
   assert.ok(!graph.byId['FOG Japan-13'].location.sources.includes('https://soundcloud.com/sabi_records'));
   assert.equal(graph.byId.yingtuitive.city,'London');
-  assert.ok(data.nodes.every(n=>M.located(graph.byId[n.id])));
+  assert.ok(data.nodes.filter(n=>!n.location).every(n=>!M.located(graph.byId[n.id])));
   const wav=graph.network('FOG Japan-5');
   assert.ok(wav.nodeIds.has('FOG Japan-6')&&wav.nodeIds.has('FOG Japan-7'));
   assert.equal(graph.byId['FOG Japan-7'].city,'Paris');
@@ -95,7 +95,7 @@ test('FOG in Bologna connects every node without inventing tracklist appearances
   assert.equal(network.nodeIds.size,graph.all.length);
   for(const n of graph.all){
     assert.ok(graph.network(n.id).nodeIds.has(hub.id),n.id);
-    assert.ok(M.located(n),n.id);
+    assert.equal(M.located(n),n.type==='episode'||!!n.location,n.id);
   }
   assert.deepEqual(graph.episodeIds(hub),[]);
   assert.deepEqual(graph.recordingIds(hub),[]);
@@ -131,4 +131,14 @@ test('country and focus share one selection and country-origin routes',()=>{
   assert.equal(graph.visualNetwork('FOG_BOLOGNA').edgeIds.size,graph.all.length-1);
   assert.equal(new Set(graph.visualEdges.map(e=>[e.source,e.target].sort().join(':'))).size,graph.visualEdges.length);
   assert.ok(!graph.visualEdges.some(e=>e.source==='FOG France-1'&&e.target==='melifera'));
+});
+
+test('China guest performance, tracklist credit and base remain distinct',()=>{
+ const ep=graph.byId.FOG_CHN,guest=graph.byId[ep.guestIds[0]];
+ assert.equal(guest.city,'Berlin');assert.equal(guest.appearances.length,1);
+ assert.deepEqual(graph.recordingIds(guest).sort(),[...ep.recordingIds].sort());
+ const cross=graph.nodes.find(n=>n.name==='CTAFAD');
+ assert.ok(graph.episodeIds(cross).includes('FOG_JAP')&&graph.episodeIds(cross).includes('FOG_CHN'));
+ const rec=graph.recordings[ep.recordingIds[0]];assert.equal(rec.credits.filter(c=>c.nodeId===cross.id).length,2);
+ for(const id of ep.recordingIds)for(const c of graph.recordings[id].credits)assert.ok(graph.byId[c.nodeId].appearances.includes(id));
 });

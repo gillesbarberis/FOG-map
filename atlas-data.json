@@ -3,6 +3,27 @@
   "playlist": "https://soundcloud.com/gilles_barberis/sets/fog",
   "episodes": [
     {
+      "id": "FOG_CHN",
+      "name": "FOG China",
+      "country": "China",
+      "lat": 35.86,
+      "lon": 104.2,
+      "angularSpan": 29,
+      "anchor_note": "Representative country anchor, not an artist location.",
+      "focusIds": [
+        "chn-98"
+      ],
+      "guestIds": [
+        "chn-98"
+      ],
+      "recordingIds": [
+        "2421761646",
+        "2421763074"
+      ],
+      "source": "https://soundcloud.com/gilles_barberis/sets/fog",
+      "status": "published"
+    },
+    {
       "id": "FOG_JAP",
       "name": "FOG_JAP",
       "country": "Japan",
@@ -20,7 +41,8 @@
         "2361046511",
         "2395019760"
       ],
-      "source": "https://soundcloud.com/gilles_barberis/sets/fog"
+      "source": "https://soundcloud.com/gilles_barberis/sets/fog",
+      "status": "published"
     },
     {
       "id": "FOG_MEX",
@@ -40,7 +62,8 @@
         "2361045119",
         "2374096649"
       ],
-      "source": "https://soundcloud.com/gilles_barberis/sets/fog"
+      "source": "https://soundcloud.com/gilles_barberis/sets/fog",
+      "status": "published"
     },
     {
       "id": "FOG_KOR",
@@ -60,7 +83,8 @@
         "2375330147",
         "2374091774"
       ],
-      "source": "https://soundcloud.com/gilles_barberis/sets/fog"
+      "source": "https://soundcloud.com/gilles_barberis/sets/fog",
+      "status": "published"
     },
     {
       "id": "FOG_FRA",
@@ -81,7 +105,8 @@
         "2396427804",
         "2396433579"
       ],
-      "source": "https://soundcloud.com/gilles_barberis/sets/fog"
+      "source": "https://soundcloud.com/gilles_barberis/sets/fog",
+      "status": "published"
     }
   ],
   "recordings": [
@@ -150,6 +175,236 @@
       "role": "guest",
       "description": "Recy, based in Seoul, seamlessly weaves percussive elements with expansive, nature-inspired soundscapes. As a producer and DJ active in Korea’s underground scene, he crafts immersive experiences, translating raw, stimulating textures into a primal language for the dancefloor. With releases on highly respected labels, he continues to push the boundaries of his sonic identity.\n\n1. Material Things / Pike - Drums for Menelik [Intertoto Remix] [2024/12th Isle]\n2. @ellellellellellellellelle - Guardarsi Indietro [2019/Oslated]\n3. @mownofficial - Patience [2021/Circular Limited]\n4. @enabofficial - Liminal [2026/Secuencias Temporales]\n5. @marco_shuttle - I Fail. You Fall. [2017/Spazio Disponibile]\n6. @robert_istoc - Experience [2026/Qilla Records]\n7. @adampits - Plateau [2026/Fur:ther Sessions]\n8. dj-fix1 & earthdog_jek - Coyote Club (@humanspacemachine Remix) [2025/Earth Dog]\n9. @solarythm_deeptech_side  & @klara_vedis - Fragmentation reality [2021/Annulled Music]\n10. Dåggěr - Drift [2022/QEONE]\n11. @johnplazamusic - Azulejo [2026/Liquid Drop Groove]\n12. @batuuk & @donato-dozzy - Drift [2026/!K7 Records]\n13. @shoall - Median [2025/Animalia]\n14. @priori-ties - Sub Lux (Sansibar Remix) [2024/Kalahari Oyster Cult]\n15. @templerat - Cloud Ladder 雲梯 [2026/Buttheads]\n16. @biocym - Aeriform (w/ SHFT) [2026/space•lab]\n17. @Lyderlyderlyder - Helichrysum [2022/Jazz-o-Tech]\n18. @yingtuitive - blue [2025/Third Place]",
       "checked_at": "2026-09-19"
+    },
+    {
+      "id": "2421761646",
+      "title": "FOG China",
+      "url": "https://soundcloud.com/gilles_barberis/fog-china",
+      "role": "main",
+      "description": "1. Faded Ghost @yehaiyahan - Talk To Me  on @svbkvlt\n2. @djangsan - Rolling Blue River (滚滚长江)  self-released\n3. @djangsan - Ping Pong with Benjamin (跟本杰明玩儿乒乓球) self-released\n4. iimmune @wavwave - pt.3 self-released\n5. @prieste5s - Falling Into Place on @immaterial-earth-records\n6. @yu_su - Cul De Sac  on @shortspanrecords\n7. @rrose1921 @polygonia - Haima on @eaux\n8. @samgoku - Zero One Lotus  on @atomnation\n9. @shaoyanpeng - Midnight Shift on Modern Sky\n10. 33EMYBW @wushanmin - Symmetry on @svbkvlt\n11. @kaishandao - To the East Coast on Newnoise\n12. @templerat - The Composition Of Air on @siamesetwinsrecords\n13. @ctafad - Aquifer on Shanshui records\n14. @rainsoft-music - Nature Resonance on @oslated\n15. @cola-ren - Heart Shaped Mole (Will Hofbauer @willhofbauer Remix) on Amwav\n16. Sun Dawei @ctafad - Harmony on @indefinite-pitch\n17. @shaoyanpeng - 02 Fall (Scene of Fu Gui’s bankrupt) self-released",
+      "checked_at": "2026-11-03",
+      "credits": [
+        {
+          "nodeId": "chn-95",
+          "position": 1,
+          "role": "credited artist",
+          "printed": "Faded Ghost @yehaiyahan - Talk To Me on @svbkvlt"
+        },
+        {
+          "nodeId": "chn-96",
+          "position": 2,
+          "role": "credited artist",
+          "printed": "@djangsan - Rolling Blue River (滚滚长江) self-released"
+        },
+        {
+          "nodeId": "chn-96",
+          "position": 3,
+          "role": "credited artist",
+          "printed": "@djangsan - Ping Pong with Benjamin (跟本杰明玩儿乒乓球) self-released"
+        },
+        {
+          "nodeId": "chn-97",
+          "position": 4,
+          "role": "credited artist",
+          "printed": "iimmune @wavwave - pt.3 self-released"
+        },
+        {
+          "nodeId": "chn-98",
+          "position": 5,
+          "role": "credited artist",
+          "printed": "@prieste5s - Falling Into Place on @immaterial-earth-records"
+        },
+        {
+          "nodeId": "FOG Japan-14",
+          "position": 6,
+          "role": "credited artist",
+          "printed": "@yu_su - Cul De Sac on @shortspanrecords"
+        },
+        {
+          "nodeId": "chn-99",
+          "position": 7,
+          "role": "credited artist",
+          "printed": "@rrose1921 @polygonia - Haima on @eaux"
+        },
+        {
+          "nodeId": "chn-100",
+          "position": 7,
+          "role": "credited artist",
+          "printed": "@rrose1921 @polygonia - Haima on @eaux"
+        },
+        {
+          "nodeId": "chn-101",
+          "position": 8,
+          "role": "credited artist",
+          "printed": "@samgoku - Zero One Lotus on @atomnation"
+        },
+        {
+          "nodeId": "chn-102",
+          "position": 9,
+          "role": "credited artist",
+          "printed": "@shaoyanpeng - Midnight Shift on Modern Sky"
+        },
+        {
+          "nodeId": "chn-103",
+          "position": 10,
+          "role": "credited artist",
+          "printed": "33EMYBW @wushanmin - Symmetry on @svbkvlt"
+        },
+        {
+          "nodeId": "chn-104",
+          "position": 11,
+          "role": "credited artist",
+          "printed": "@kaishandao - To the East Coast on Newnoise"
+        },
+        {
+          "nodeId": "temple-rat",
+          "position": 12,
+          "role": "credited artist",
+          "printed": "@templerat - The Composition Of Air on @siamesetwinsrecords"
+        },
+        {
+          "nodeId": "FOG Japan-4",
+          "position": 13,
+          "role": "credited artist",
+          "printed": "@ctafad - Aquifer on Shanshui records"
+        },
+        {
+          "nodeId": "chn-105",
+          "position": 14,
+          "role": "credited artist",
+          "printed": "@rainsoft-music - Nature Resonance on @oslated"
+        },
+        {
+          "nodeId": "chn-106",
+          "position": 15,
+          "role": "credited artist",
+          "printed": "@cola-ren - Heart Shaped Mole (Will Hofbauer @willhofbauer Remix) on Amwav"
+        },
+        {
+          "nodeId": "chn-107",
+          "position": 15,
+          "role": "remixer",
+          "printed": "@cola-ren - Heart Shaped Mole (Will Hofbauer @willhofbauer Remix) on Amwav"
+        },
+        {
+          "nodeId": "FOG Japan-4",
+          "position": 16,
+          "role": "credited artist",
+          "printed": "Sun Dawei @ctafad - Harmony on @indefinite-pitch"
+        },
+        {
+          "nodeId": "chn-102",
+          "position": 17,
+          "role": "credited artist",
+          "printed": "@shaoyanpeng - 02 Fall (Scene of Fu Gui’s bankrupt) self-released"
+        }
+      ]
+    },
+    {
+      "id": "2421763074",
+      "title": "FOG China invites Prieste5s",
+      "url": "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s",
+      "role": "guest",
+      "description": "1. 音章 Music Chapter - 丰江舟 Feng Jiangzhou\n2. Om Mani Padme Hum 六字真言 - Howie Lee\n3. Lost In Bamboos - COLA REN\n4. Yi Gui 一归 - Christiaan Virant and 张荐\n5. 土 Soil - 若潭 ruò tán\n6. NEI / 内 - LI YILEI\n7. Nature in Mind - Night Swimmer\n8. Breed some animals and call them sheep - Howie Lee\n9. 吉祥大戏院楼梯间 2024年09月21日 (Jixiang Grand Theatre, Stairwell, 9/21/24) - 胡格吉\n乐图\n10. finger as metronome, says no 手指作为节拍器，说不 - ake 阿科\n11. 禅径 - SHAO\n12. MUU / 木 - LI YILEI\n13. MAY SILENCE BE WITH YOU.\n- Hualun（花伦）\n14. Da Birdi - otay:onii\n15. aphasia - WISEFAKE",
+      "checked_at": "2026-11-03",
+      "credits": [
+        {
+          "nodeId": "chn-108",
+          "position": 1,
+          "role": "credited artist",
+          "printed": "音章 Music Chapter - 丰江舟 Feng Jiangzhou"
+        },
+        {
+          "nodeId": "chn-109",
+          "position": 2,
+          "role": "credited artist",
+          "printed": "Om Mani Padme Hum 六字真言 - Howie Lee"
+        },
+        {
+          "nodeId": "chn-106",
+          "position": 3,
+          "role": "credited artist",
+          "printed": "Lost In Bamboos - COLA REN"
+        },
+        {
+          "nodeId": "chn-110",
+          "position": 4,
+          "role": "credited artist",
+          "printed": "Yi Gui 一归 - Christiaan Virant and 张荐"
+        },
+        {
+          "nodeId": "chn-111",
+          "position": 4,
+          "role": "credited artist",
+          "printed": "Yi Gui 一归 - Christiaan Virant and 张荐"
+        },
+        {
+          "nodeId": "chn-112",
+          "position": 5,
+          "role": "credited artist",
+          "printed": "土 Soil - 若潭 ruò tán"
+        },
+        {
+          "nodeId": "chn-113",
+          "position": 6,
+          "role": "credited artist",
+          "printed": "NEI / 内 - LI YILEI"
+        },
+        {
+          "nodeId": "chn-114",
+          "position": 7,
+          "role": "credited artist",
+          "printed": "Nature in Mind - Night Swimmer"
+        },
+        {
+          "nodeId": "chn-109",
+          "position": 8,
+          "role": "credited artist",
+          "printed": "Breed some animals and call them sheep - Howie Lee"
+        },
+        {
+          "nodeId": "chn-115",
+          "position": 9,
+          "role": "credited artist",
+          "printed": "吉祥大戏院楼梯间 2024年09月21日 (Jixiang Grand Theatre, Stairwell, 9/21/24) - 胡格吉 乐图"
+        },
+        {
+          "nodeId": "chn-116",
+          "position": 10,
+          "role": "credited artist",
+          "printed": "finger as metronome, says no 手指作为节拍器，说不 - ake 阿科"
+        },
+        {
+          "nodeId": "chn-102",
+          "position": 11,
+          "role": "credited artist",
+          "printed": "禅径 - SHAO"
+        },
+        {
+          "nodeId": "chn-113",
+          "position": 12,
+          "role": "credited artist",
+          "printed": "MUU / 木 - LI YILEI"
+        },
+        {
+          "nodeId": "chn-117",
+          "position": 13,
+          "role": "credited artist",
+          "printed": "MAY SILENCE BE WITH YOU. - Hualun（花伦）"
+        },
+        {
+          "nodeId": "chn-118",
+          "position": 14,
+          "role": "credited artist",
+          "printed": "Da Birdi - otay:onii"
+        },
+        {
+          "nodeId": "chn-119",
+          "position": 15,
+          "role": "credited artist",
+          "printed": "aphasia - WISEFAKE"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -1788,7 +2043,8 @@
       "verification_status": "pending",
       "sources": [],
       "appearances": [
-        "2361046511"
+        "2361046511",
+        "2421761646"
       ],
       "location": {
         "city": "Osaka",
@@ -1804,7 +2060,8 @@
         "note": ""
       },
       "appearance_sources": [
-        "https://soundcloud.com/gilles_barberis/fog-japan"
+        "https://soundcloud.com/gilles_barberis/fog-japan",
+        "https://soundcloud.com/gilles_barberis/fog-china"
       ],
       "geography_research": {
         "checked_at": "2026-09-19",
@@ -1813,7 +2070,10 @@
           "https://soundcloud.com/ctafad"
         ],
         "note": ""
-      }
+      },
+      "aliases": [
+        "Sun Dawei"
+      ]
     },
     {
       "id": "FOG Japan-5",
@@ -2144,7 +2404,8 @@
       "verification_status": "pending",
       "sources": [],
       "appearances": [
-        "2395019760"
+        "2395019760",
+        "2421761646"
       ],
       "location": {
         "city": "London",
@@ -2160,7 +2421,8 @@
         "note": "Current artist profile says London; supersedes older Vancouver biographies."
       },
       "appearance_sources": [
-        "https://soundcloud.com/gilles_barberis/fog-japan-invites-yoichiro"
+        "https://soundcloud.com/gilles_barberis/fog-japan-invites-yoichiro",
+        "https://soundcloud.com/gilles_barberis/fog-china"
       ],
       "geography_research": {
         "checked_at": "2026-09-19",
@@ -3185,12 +3447,14 @@
         "note": "Current artist profile identifies Berlin. Artist studio operates in both Berlin and Shanghai."
       },
       "appearances": [
-        "2374091774"
+        "2374091774",
+        "2421761646"
       ],
       "verification_status": "pending",
       "sources": [],
       "appearance_sources": [
-        "https://soundcloud.com/gilles_barberis/recy-x-fog-korea"
+        "https://soundcloud.com/gilles_barberis/recy-x-fog-korea",
+        "https://soundcloud.com/gilles_barberis/fog-china"
       ],
       "geography_research": {
         "checked_at": "2026-09-19",
@@ -3347,6 +3611,586 @@
         ],
         "note": "Public professional profile identifies Patterson; city-level mapping only. Artist Bandcamp uses broader New York."
       }
+    },
+    {
+      "id": "chn-95",
+      "type": "artist",
+      "name": "Faded Ghost",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-96",
+      "type": "artist",
+      "name": "Djang San",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-97",
+      "type": "artist",
+      "name": "iimmune",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-98",
+      "type": "artist",
+      "name": "Prieste5s",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": {
+        "city": "Berlin",
+        "country": "Germany",
+        "precision": "city",
+        "status": "reported",
+        "sources": [
+          "https://www.nts.live/shows/gigi-fm/episodes/gigi-fm-3rd-december-2025"
+        ],
+        "lat": 52.52,
+        "lon": 13.405,
+        "checked_at": "2026-11-03"
+      },
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "reported",
+        "sources": [
+          "https://www.nts.live/shows/gigi-fm/episodes/gigi-fm-3rd-december-2025"
+        ],
+        "checked_at": "2026-11-03"
+      }
+    },
+    {
+      "id": "chn-99",
+      "type": "artist",
+      "name": "Rrose",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-100",
+      "type": "artist",
+      "name": "Polygonia",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-101",
+      "type": "artist",
+      "name": "Sam Goku",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-102",
+      "type": "artist",
+      "name": "SHAO",
+      "appearances": [
+        "2421761646",
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china",
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": {
+        "city": "Beijing",
+        "country": "China",
+        "lat": 39.9,
+        "lon": 116.4,
+        "precision": "city",
+        "status": "reported",
+        "sources": [
+          "https://ra.co/dj/shao/biography"
+        ],
+        "checked_at": "2026-11-03"
+      },
+      "verification_status": "pending",
+      "sources": [
+        "https://shaoyanpeng.bandcamp.com/"
+      ],
+      "geography_research": {
+        "status": "reported",
+        "sources": [
+          "https://ra.co/dj/shao/biography"
+        ],
+        "checked_at": "2026-11-03"
+      },
+      "aliases": [
+        "shaoyanpeng",
+        "Shao Yanpeng"
+      ]
+    },
+    {
+      "id": "chn-103",
+      "type": "artist",
+      "name": "33EMYBW",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-104",
+      "type": "artist",
+      "name": "Kaishandao",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-105",
+      "type": "artist",
+      "name": "Rainsoft",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-106",
+      "type": "artist",
+      "name": "Cola Ren",
+      "appearances": [
+        "2421761646",
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china",
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-107",
+      "type": "artist",
+      "name": "Will Hofbauer",
+      "appearances": [
+        "2421761646"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-108",
+      "type": "artist",
+      "name": "丰江舟 Feng Jiangzhou",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-109",
+      "type": "artist",
+      "name": "Howie Lee",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-110",
+      "type": "artist",
+      "name": "Christiaan Virant",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-111",
+      "type": "artist",
+      "name": "张荐",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-112",
+      "type": "artist",
+      "name": "若潭 ruò tán",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-113",
+      "type": "artist",
+      "name": "LI YILEI",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-114",
+      "type": "artist",
+      "name": "Night Swimmer",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-115",
+      "type": "artist",
+      "name": "胡格吉乐图",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-116",
+      "type": "artist",
+      "name": "ake 阿科",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-117",
+      "type": "artist",
+      "name": "Hualun（花伦）",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-118",
+      "type": "artist",
+      "name": "otay:onii",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
+    },
+    {
+      "id": "chn-119",
+      "type": "artist",
+      "name": "WISEFAKE",
+      "appearances": [
+        "2421763074"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-11-03",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-china-invites-prieste5s"
+        ],
+        "note": "Tracklist credit; the episode country does not establish an artist base."
+      }
     }
   ],
   "relations": [
@@ -3410,8 +4254,12 @@
       "source": "FOG Mexico-4",
       "target": "st",
       "kind": "released_on",
-      "verification_status": "provided_unverified",
-      "sources": []
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://secuenciastemporales.bandcamp.com/album/rapt-agog-subducting-inscribing-st095"
+      ],
+      "evidence": "Subduction · ST095",
+      "checked_at": "2026-11-03"
     },
     {
       "source": "FOG Mexico-5",
