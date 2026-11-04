@@ -24,7 +24,19 @@ From 2020 to 2022, Gilles assembled and sold hundreds of DIY Eurorack modules, c
 
 ## Website
 
-Static HTML, CSS, Canvas 2D and WebGL; no build step or account credentials required.
+Static HTML, CSS, Canvas 2D and MapLibre GL JS 6.16.0; no build step or account credentials required.
+
+### Map engine and geographic scale
+
+The map uses **MapLibre GL JS**, loaded at a pinned version from unpkg, with **OpenFreeMap vector tiles based on OpenStreetMap**. The local night image remains the globe's opening view and fades out as country, city and street cartography comes into view. `map-style.json` holds the FOG palette and layer rules; `atlas-map.js` handles projection, geographic scale and navigation. The existing editorial graph and recording data stay separate in `atlas-model.js` and `atlas-data.json`.
+
+Drag, wheel/pinch, keyboard navigation and +/− use MapLibre. **Explore the local scene** sets a country-specific zoom; **Explore the city** opens the reported city. Back restores the previous selection and camera. Playback remains in its independent dock. The map includes a metric scale and linked attribution.
+
+Country references disappear at city scale; approximate city points and their routes disappear at street scale. A city coordinate never becomes a purported artist address. Entries marked `provided_unverified` use hollow dashed markers and a “to verify” label; entries without coordinates stay in the searchable archive. This engine update does not verify or change any editorial data.
+
+The vector basemap, fonts and icons need OpenFreeMap connectivity; the MapLibre module needs its CDN. No map account, API key, geolocation permission, Ghost database connection or artist-data upload is involved. If the engine cannot load, the searchable archive and episode panels remain usable.
+
+The style adapts OpenFreeMap Dark / OpenMapTiles Dark Matter. [Credits and licences](assets/LICENSE-map-style.md) describe the sources and FOG modifications. The local Mercator night tile can be rebuilt with `python3 scripts/build-night-map.py` (Pillow and NumPy); it is derived from the existing licensed Earth image.
 
 ### Visual design
 
@@ -62,7 +74,7 @@ The searchable list includes episodes, producers, labels and festivals, includin
 - In the pre-China archive, 95 entities had map coordinates: 87 sourced, reported or editorially set positions and 8 inherited atlas positions. Country and regional precision is retained where a city is not established. Cards now link the available evidence; the [geography research register](research/artist-geography.md) retains evidence and editorial reasoning. WAV uses a Tokyo anchor with a Tokyo / Paris display and connections to both members; Asuna & Opitope uses Tokyo as an editorial inference.
 - A country episode anchor is representative cartography, not an artist address. V0 illustrative artist coordinates are not imported into the live geography. An artist’s appearance in an episode never establishes residence or nationality.
 - Each previously unlocated producer was researched through public profiles, releases, interviews and related sources. Unresolved cases retain explicit notes and source links in panels and search; no episode location is substituted for an artist base.
-- Connected producers are brighter and labelled when an episode is selected or hovered. At close zoom, local producer names are available even in countries without their own episode. Routes use a subtle flight-path curve, soft glow and a fine luminous core.
+- Connected producers are brighter and labelled when an episode is selected or hovered. At close zoom, local producer names are available even in countries without their own episode. Routes follow great circles, with native globe clipping, dateline handling, soft glow and a fine luminous core.
 - Legacy label/festival relationships retain their original verification status. Newly sourced relationships carry the relevant recording URL.
 
 To locate an artist, update their `location` with `city`, `country`, `lat`, `lon`, `precision`, `status`, `sources` and `checked_at`. Keep country-level estimates explicitly marked; do not silently turn a country estimate into a city address. Each node’s `appearances` references recording IDs, so it can occur in multiple countries’ tracklists without duplication.
@@ -82,9 +94,9 @@ A stable authenticated account integration is a separate application: SoundCloud
 
 ## Validation
 
-Run `node --test tests/atlas-model.test.js` (Node 18+) and `node --check app.js`. The tests cover referential integrity, distinct main/guest appearances, cross-country memberships, missing locations, country-specific semantic zoom and great-circle endpoints.
+Run `node --test tests/*.test.js` (Node 18+) and `node --check app.js`. The tests cover referential integrity, distinct main/guest appearances, cross-country memberships, missing locations, country-specific semantic zoom and great-circle endpoints.
 
-Browser checks cover clickable country labels, persistent selection, episode and producer cards, semantic zoom, embedded playback, and narrow layouts. Chrome playback was verified, including continued playback during scene navigation and a minimized player at 320px. Layouts were checked at 390px and 320px without horizontal overflow. These are desktop viewport simulations, not physical-device tests. The Codex in-app browser left the SoundCloud iframe blank on localhost; use Chrome for audio review of this local preview.
+MapLibre verification (2026-11-04): globe and country navigation; Berlin and Bologna street detail; city/country markers hidden before they could imply addresses; search for an unlocated artist without camera reassignment; back-navigation; and SoundCloud widget playback preserved during selection changes. The in-app browser loaded and played the China recording on localhost. Layouts were checked at the desktop viewport, 390px and 320px without horizontal overflow. These are desktop viewport simulations, not physical-device touch tests. Eighteen automated tests cover editorial integrity and the geographic rules, including dateline routes and globe occlusion.
 
 ## GitHub Pages
 
