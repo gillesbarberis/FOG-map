@@ -1,0 +1,214 @@
+{
+  "source": "Ableton Live arrangement fog_ghost.als, 12 December 2026",
+  "method": "Clip CurrentStart/CurrentEnd in quarter-note beats, integrated over the linear tempo automation. Adjacent Unity SQ clips merged. Export starts at arrangement beat zero.",
+  "tempoEvents": [
+    {
+      "beat": 0,
+      "bpm": 128.0
+    },
+    {
+      "beat": 2288.0,
+      "bpm": 128.0
+    },
+    {
+      "beat": 2320.0,
+      "bpm": 141.0
+    },
+    {
+      "beat": 2875.860927353896,
+      "bpm": 141.0
+    },
+    {
+      "beat": 3072.0,
+      "bpm": 147.0
+    },
+    {
+      "beat": 3760.0,
+      "bpm": 147.0
+    },
+    {
+      "beat": 3840.0,
+      "bpm": 159.0
+    },
+    {
+      "beat": 4608.0,
+      "bpm": 159.0
+    },
+    {
+      "beat": 4643.334422348485,
+      "bpm": 135.0
+    },
+    {
+      "beat": 4672.0,
+      "bpm": 100.0
+    },
+    {
+      "beat": 4763.643169850982,
+      "bpm": 100.0
+    },
+    {
+      "beat": 5162.0,
+      "bpm": 100.0
+    },
+    {
+      "beat": 5280.0,
+      "bpm": 95.0
+    },
+    {
+      "beat": 5344.0,
+      "bpm": 95.0
+    },
+    {
+      "beat": 5376.0,
+      "bpm": 95.0
+    },
+    {
+      "beat": 5760.0,
+      "bpm": 95.0
+    },
+    {
+      "beat": 5800.0,
+      "bpm": 130.0
+    },
+    {
+      "beat": 5824.0,
+      "bpm": 130.0
+    },
+    {
+      "beat": 5888.0,
+      "bpm": 130.0
+    },
+    {
+      "beat": 8472.0,
+      "bpm": 130.0
+    },
+    {
+      "beat": 8502.0,
+      "bpm": 135.0
+    },
+    {
+      "beat": 9064.0,
+      "bpm": 135.0
+    },
+    {
+      "beat": 9168.0,
+      "bpm": 140.0
+    },
+    {
+      "beat": 9768.0,
+      "bpm": 140.0
+    },
+    {
+      "beat": 9856.0,
+      "bpm": 150.0
+    },
+    {
+      "beat": 10272.0,
+      "bpm": 150.0
+    },
+    {
+      "beat": 10334.608173857392,
+      "bpm": 105.0
+    }
+  ],
+  "arrangementEndSeconds": 5189.550954097169,
+  "mp3DurationSeconds": 5189.592,
+  "tracks": [
+    {
+      "id": 1,
+      "startBeat": 0.0,
+      "startSeconds": 0,
+      "endSeconds": 428.0
+    },
+    {
+      "id": 2,
+      "startBeat": 832.0,
+      "startSeconds": 390.0,
+      "endSeconds": 809.6693542053649
+    },
+    {
+      "id": 3,
+      "startBeat": 1392.0,
+      "startSeconds": 652.5,
+      "endSeconds": 1099.7597279684085
+    },
+    {
+      "id": 4,
+      "startBeat": 2015.00390625,
+      "startSeconds": 944.5330810546875,
+      "endSeconds": 1385.3688846490147
+    },
+    {
+      "id": 5,
+      "startBeat": 2784.0,
+      "startSeconds": 1284.2330302645166,
+      "endSeconds": 1713.0915680753083
+    },
+    {
+      "id": 6,
+      "startBeat": 3623.65625,
+      "startSeconds": 1630.2250431785546,
+      "endSeconds": 2047.412946821838
+    },
+    {
+      "id": 7,
+      "startBeat": 4576.0,
+      "startSeconds": 1995.0000486158383,
+      "endSeconds": 2392.8392641768487
+    },
+    {
+      "id": 8,
+      "startBeat": 5170.4375,
+      "startSeconds": 2335.3489064727164,
+      "endSeconds": 2735.1715735428807
+    },
+    {
+      "id": 9,
+      "startBeat": 5746.5,
+      "startSeconds": 2697.54021888996,
+      "endSeconds": 3144.1129446717514
+    },
+    {
+      "id": 10,
+      "startBeat": 6562.5,
+      "startSeconds": 3079.4975584954277,
+      "endSeconds": 3438.3437123415815
+    },
+    {
+      "id": 11,
+      "startBeat": 7230.5,
+      "startSeconds": 3387.80525080312,
+      "endSeconds": 3661.036021594828
+    },
+    {
+      "id": 12,
+      "startBeat": 7690.328125,
+      "startSeconds": 3600.0336161877353,
+      "endSeconds": 3959.5558157429878
+    },
+    {
+      "id": 13,
+      "startBeat": 8310.5,
+      "startSeconds": 3886.2667892646587,
+      "endSeconds": 4248.373468203446
+    },
+    {
+      "id": 14,
+      "startBeat": 8790.4921875,
+      "startSeconds": 4102.610518876945,
+      "endSeconds": 4623.324334867942
+    },
+    {
+      "id": 15,
+      "startBeat": 9664.33203125,
+      "startSeconds": 4482.270094258546,
+      "endSeconds": 4773.811430674164
+    },
+    {
+      "id": 16,
+      "startBeat": 10271.5,
+      "startSeconds": 4729.327459867942,
+      "endSeconds": 5189.550954097169
+    }
+  ]
+}

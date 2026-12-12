@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#020406">
+  <meta name="description" content="FOG Norway × Ghost Collective. A continuous mix, sixteen tracks and a timeline connecting the music to its producers.">
+  <title>FOG Norway × Ghost Collective</title>
+  <link rel="stylesheet" href="../style.css?v=20261104">
+  <link rel="stylesheet" href="norway.css?v=1">
+  <script src="player.js?v=1" type="module"></script>
+</head>
+<body class="norway">
+  <a class="skip-link" href="#listening">Skip to player</a>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="FOG Atlas home">FOG</a>
+    <div class="strap">MUSIC <b>/</b> PEOPLE <b>/</b> PLACES <b>/</b> NETWORKS</div>
+    <nav aria-label="FOG navigation"><a href="../">Atlas</a><a href="./" aria-current="page">Norway</a></nav>
+  </header>
+  <main class="listening-page">
+    <section class="episode-intro" aria-labelledby="episode-title">
+      <div class="intro-copy">
+        <p class="eyebrow">FOG / RADIO &amp; CONNECTIONS</p>
+        <h1 id="episode-title">Norway<span>× Ghost Collective</span></h1>
+        <p class="episode-description">Sixteen tracks. A shared listening space.<br>Music exchanged through the Ghost Collective community.</p>
+      </div>
+      <div class="episode-orbit" aria-hidden="true"><div class="orbit-ring"></div><div class="orbit-globe"></div><span class="orbit-label">FOG / NORWAY</span></div>
+    </section>
+    <section id="listening" class="listening" aria-labelledby="player-heading">
+      <div class="section-heading"><h2 id="player-heading">The mix</h2><p>FOG — Effe or Gilles <span>·</span> 86:29 <span>·</span> 16 tracks</p></div>
+      <audio id="audio" controls preload="none" aria-label="FOG Norway continuous mix"></audio>
+      <div id="custom-player" hidden>
+        <div class="transport">
+          <button id="play" class="play-button" aria-label="Play mix" aria-pressed="false" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7z"/></svg></button>
+          <div class="playing-copy"><p class="eyebrow" id="play-state">READY TO LISTEN</p><p id="now-playing">Laura MRLS <span>— Nebel</span></p></div>
+          <output class="clock" id="clock" aria-label="Playback time">00:00 <span>/ 86:29</span></output>
+          <label class="volume-label" for="volume">Volume<input id="volume" type="range" min="0" max="1" step="0.01" value="1"></label>
+        </div>
+        <div class="waveform-wrap"><canvas id="waveform" aria-hidden="true"></canvas><input id="seek" class="waveform-seek" type="range" min="0" max="5189.592" step="0.1" value="0" aria-label="Seek in the mix" aria-valuetext="00:00 of 86:29" disabled></div>
+        <div class="waveform-caption"><span>00:00</span><p>Select a point in the waveform to listen</p><span>86:29</span></div>
+      </div>
+      <p id="player-status" class="player-status" role="status" hidden></p>
+    </section>
+    <section class="timeline-section" aria-labelledby="timeline-title">
+      <div class="section-heading"><h2 id="timeline-title">People on the timeline</h2><p>Timecodes play the mix. Names open Ghost profiles.</p></div>
+      <div id="timeline-scroll" class="timeline-scroll" role="region" aria-label="Track timeline, scroll horizontally on smaller screens" tabindex="0"><div id="timeline" class="timeline"><div id="timeline-grid" class="timeline-grid" aria-hidden="true"></div><div id="timeline-tracks"></div><div id="playhead" class="playhead" aria-hidden="true"><span id="playhead-time">00:00</span></div></div></div>
+      <p class="timeline-note">The overlaps follow the mix. Scroll sideways to explore the full timeline on smaller screens.</p>
+    </section>
+    <section class="tracklist-section" aria-labelledby="tracklist-title">
+      <div class="section-heading"><h2 id="tracklist-title">The tracklist</h2><p>Unreleased, forthcoming &amp; recent releases</p></div>
+      <ol id="tracklist" class="tracklist"></ol>
+      <noscript><p>Enable JavaScript to view the interactive timeline and tracklist. The audio player remains available.</p></noscript>
+    </section>
+    <div class="episode-end"><p>A connection starts with listening.</p><a href="https://ghost-collective.com/" target="_blank" rel="noopener noreferrer">Explore Ghost Collective</a><a href="../">Back to FOG Atlas</a></div>
+  </main>
+  <footer><span>FOG — EFFE OR GILLES</span><span>NORWAY × GHOST COLLECTIVE</span><a href="../#research">ABOUT FOG</a></footer>
+</body>
+</html>

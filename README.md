@@ -100,6 +100,12 @@ MapLibre verification (2026-11-04): globe and country navigation; Berlin and Bol
 
 ## GitHub Pages
 
+### FOG Norway × Ghost Collective
+
+[Open the Norway listening page](https://gillesbarberis.github.io/FOG-map/norway/). The page follows the atlas design and links back to it. Its audio waveform, three-lane timeline and full tracklist use sixteen cue points extracted from the original Ableton arrangement, including tempo changes. Producer names open the corresponding Ghost profiles; timecodes seek within the continuous mix. See [the player notes](norway/README.md) for audio hosting and timing provenance.
+
+Audio publication is pending upload of the original MP3 as a GitHub release asset. Until its public URL is added to `norway/mix.json`, the public page displays a coming-soon message and leaves the producer profiles available. Local preview can use the ignored `norway/audio/fog_norway.mp3` file.
+
 Settings → Pages → Deploy from a branch → main → / (root). Relative paths support https://gillesbarberis.github.io/FOG-map/.
 
 The local Earth texture is from [three-globe](https://github.com/vasturiano/three-globe/blob/master/example/img/earth-night.jpg), under the MIT licence in `assets/LICENSE-three-globe.txt`. City lights are background cartography, not FOG network points. Practice preserves the future/non-operational status of the Atmos/d&b room and keeps TENS documentation high-level.

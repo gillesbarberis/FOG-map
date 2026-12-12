@@ -1,0 +1,87 @@
+.norway{font-size:16px;background:radial-gradient(ellipse at 82% 10%,#10213155,transparent 36%),var(--bg)}
+.norway .site-header{border-bottom:1px solid #29343e88;gap:32px}
+.site-header nav{margin-left:auto;display:flex;gap:28px;font:14px var(--mono)}
+.site-header nav a{padding:14px 0;color:var(--muted)}
+.site-header nav a:hover,.site-header nav a[aria-current]{color:var(--gold)}
+.site-header nav a[aria-current]{border-bottom:1px solid var(--gold)}
+.skip-link{position:absolute;left:20px;top:-80px;background:var(--gold);color:var(--bg);padding:12px;z-index:20}
+.skip-link:focus{top:12px}
+.listening-page{width:min(1280px,calc(100% - 88px));margin:0 auto}
+.episode-intro{display:flex;align-items:center;justify-content:space-between;gap:36px;padding:68px 0 52px}
+.norway .eyebrow{font:13px/1.5 var(--mono);letter-spacing:.13em;color:var(--muted);margin:0 0 14px}
+.episode-intro h1{font-size:clamp(64px,9vw,112px);font-weight:300;letter-spacing:-.055em;line-height:.96;margin:0}
+.episode-intro h1 span{display:block;color:var(--gold);font-size:clamp(26px,3.8vw,48px);letter-spacing:-.03em;line-height:1.3;margin-top:12px}
+.episode-description{color:#aab9c9;line-height:1.7;margin:24px 0 0;max-width:620px}
+.episode-orbit{position:relative;width:250px;height:250px;flex-shrink:0;display:grid;place-items:center}
+.orbit-globe{width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 30% 28%,transparent 10%,#02040688 62%,#020406 85%),url('../assets/earth-night.jpg') 53% 35%/auto 220px;box-shadow:inset 4px 1px 24px #859fc222,0 0 36px #408bc022;border:1px solid #809cbd55}
+.orbit-ring{position:absolute;inset:0;border:1px solid #52677966;border-radius:50%;transform:rotate(-28deg) scaleY(.48)}
+.orbit-ring::after{content:'';position:absolute;width:7px;height:7px;border-radius:50%;background:var(--gold);left:20px;top:44px;box-shadow:0 0 16px #ffc356}
+.orbit-label{position:absolute;bottom:0;font:12px var(--mono);letter-spacing:.15em;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px 30px;margin:0 0 22px;flex-wrap:wrap}
+.section-heading h2{font-size:18px;font-weight:400;margin:0;letter-spacing:-.02em}
+.section-heading p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}
+.section-heading p span{color:#536675;padding:0 6px}
+.listening{border:1px solid #34424d;padding:26px 30px 16px;background:#060c12b3}
+.norway audio{width:100%;margin-bottom:20px}
+.transport{display:flex;align-items:center;gap:20px;margin-top:30px}
+.play-button{height:64px;width:64px;border:1px solid #b39461;border-radius:50%;background:#c9a76b0b;color:var(--gold);flex-shrink:0;display:grid;place-items:center}
+.play-button:hover{background:#c9a76b22;border-color:var(--gold)}
+.play-button:disabled,.cue:disabled{opacity:.5;cursor:default}
+.play-button svg{width:28px;height:28px;fill:currentColor}
+.playing-copy{min-width:0;flex:1}
+.playing-copy .eyebrow{font-size:12px;margin:0 0 8px}
+#now-playing{margin:0;font-size:18px;line-height:1.5;overflow-wrap:anywhere}
+#now-playing span{color:var(--muted)}
+.clock{font:14px var(--mono);white-space:nowrap;color:var(--gold)}
+.clock span{color:var(--muted)}
+.volume-label{font:12px var(--mono);color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:100px}
+.norway input[type=range]{accent-color:var(--gold);padding:0;margin:0;border:0}
+.waveform-wrap{height:126px;position:relative;margin:28px 0 0}
+#waveform{display:block;width:100%;height:100%}
+.norway .waveform-seek{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:crosshair}
+.waveform-wrap:focus-within{outline:2px solid var(--gold);outline-offset:6px}
+.waveform-caption{display:flex;align-items:center;justify-content:space-between;gap:14px;font:12px var(--mono);color:var(--muted);margin-top:12px}
+.waveform-caption p{font:13px Arial,sans-serif;text-align:center;margin:0}
+.player-status{font-size:14px;color:var(--gold);line-height:1.6;margin:16px 0}
+.player-status a{text-decoration:underline}
+.timeline-section{padding:44px 0 0}
+.timeline-scroll{overflow-x:auto;border:1px solid var(--line);scrollbar-color:#556b7c #0a1118;scrollbar-width:thin;padding:30px 22px 4px;background:#060c1299}
+.timeline{position:relative;min-width:1120px;height:395px}
+.timeline-grid{position:absolute;inset:0;pointer-events:none}
+.time-gridline{position:absolute;top:0;bottom:18px;border-left:1px solid #29343e88}
+.time-gridline span{position:absolute;bottom:-22px;color:var(--muted);font:12px var(--mono);white-space:nowrap;transform:translateX(-50%)}
+.time-gridline:first-child span{transform:none}
+.time-gridline:last-child span{transform:translateX(-100%)}
+.timeline-track{position:absolute;top:calc(var(--lane)*118px);left:var(--left);width:var(--width);padding:10px 8px 8px;min-height:88px;border-left:2px solid #7f96a8;background:#0d1923;border-top:1px solid #293a47;border-bottom:1px solid #293a47;transition:background .15s,border-color .15s}
+.timeline-track[data-current]{border-color:var(--gold);background:#28251c;z-index:2}
+.cue{font:13px/1.5 var(--mono);padding:0;min-height:28px;display:inline-flex;align-items:center;color:#c2a876;white-space:nowrap}
+.cue:hover{color:#ffe0a6;text-decoration:underline;text-underline-offset:4px}
+.producer-link{font-size:14px;line-height:1.35;display:inline;overflow-wrap:normal}
+.producer-link:hover{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.timeline-track .producer-names{line-height:1.3}
+.timeline-track .producer-names .join{font-size:13px;color:var(--muted)}
+.playhead{position:absolute;top:-18px;bottom:14px;left:0;pointer-events:none;border-left:1px solid var(--gold);z-index:4}
+.playhead span{position:absolute;top:-6px;left:5px;font:12px var(--mono);color:var(--gold);background:#060c12;padding:0 3px}
+.timeline-note{font-size:13px;color:var(--muted);line-height:1.5;margin:12px 0 0}
+.tracklist-section{margin:54px 0 0}
+.tracklist{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.track-row{display:grid;grid-template-columns:30px 72px minmax(0,1.3fr) minmax(0,1fr);align-items:start;gap:18px;padding:22px 12px;border-bottom:1px solid var(--line);position:relative}
+.track-row[data-current]{background:linear-gradient(90deg,#d5ac6d12,transparent);box-shadow:inset 2px 0 var(--gold)}
+.track-number{font:12px var(--mono);color:#8293a3;padding-top:7px}
+.track-row .cue{font-size:14px;min-height:32px}
+.track-info .producer-names{font-size:17px;line-height:1.6}
+.track-info .producer-link{font-size:17px}
+.track-info .join{color:var(--muted);font-size:15px}
+.track-title{color:#aab9c9;font-size:15px;line-height:1.6;margin:2px 0 0}
+.track-credits{font-size:13px;color:var(--muted);line-height:1.6;margin:4px 0 0}
+.track-release{color:var(--muted);font-size:14px;line-height:1.7;margin:5px 0 0}
+.track-release a:hover{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.episode-end{display:flex;align-items:center;gap:18px 30px;flex-wrap:wrap;padding:48px 0 60px}
+.episode-end p{font-size:20px;font-weight:300;flex:1 1 300px;color:#b9c9d8;margin:0}
+.episode-end a{font-size:14px;color:var(--gold);min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid #635333}
+.episode-end a:hover{border-color:var(--gold)}
+.norway footer{font-size:12px;line-height:1.6;border-top:1px solid var(--line);padding-top:22px;flex-wrap:wrap}
+@media(min-width:1500px){.listening-page{width:min(1400px,calc(100% - 100px))}.timeline{min-width:1120px}}
+@media(max-width:900px){.listening-page{width:calc(100% - 48px)}.episode-orbit{width:190px;height:190px}.orbit-globe{width:145px;height:145px}.site-header nav{gap:20px}.volume-label{display:none}.track-row{grid-template-columns:24px 65px minmax(0,1fr);gap:12px}.track-release{grid-column:3;margin-top:0}.track-info{grid-column:3}.track-number,.track-row>.cue{grid-row:1/3}}
+@media(max-width:600px){.norway .site-header{height:76px;padding:0 22px;gap:20px}.site-header nav{font-size:13px;gap:18px}.listening-page{width:calc(100% - 36px)}.episode-intro{padding:42px 0 34px;gap:0;position:relative}.episode-intro h1{font-size:70px}.episode-intro h1 span{font-size:29px}.episode-orbit{position:absolute;right:-5px;top:18px;width:110px;height:110px;opacity:.5;z-index:-1}.orbit-globe{width:80px;height:80px}.orbit-label{display:none}.episode-description{font-size:15px;margin-top:22px}.norway .eyebrow{font-size:12px}.section-heading{margin-bottom:18px}.section-heading p{font-size:13px}.listening{padding:22px 18px 14px}.transport{flex-wrap:wrap;gap:16px;margin-top:22px}.play-button{width:54px;height:54px}.playing-copy{flex-basis:calc(100% - 72px)}#now-playing{font-size:16px}.clock{margin-left:70px;margin-top:-3px}.waveform-wrap{height:100px;margin-top:18px}.waveform-caption p{font-size:12px}.waveform-caption{gap:8px}.timeline-section{padding-top:34px}.timeline-scroll{padding:30px 14px 6px}.tracklist-section{margin-top:38px}.track-row{grid-template-columns:23px 57px minmax(0,1fr);padding:18px 7px;gap:10px}.track-info .producer-link{font-size:16px}.track-title{font-size:14px}.track-release{font-size:13px}.track-row .cue{font-size:13px}.track-number{font-size:12px}.episode-end{padding:34px 0 40px;gap:14px 24px}.episode-end p{font-size:19px;flex-basis:100%}.norway footer{padding-left:18px;padding-right:18px;gap:12px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
