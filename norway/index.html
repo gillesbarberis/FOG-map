@@ -7,7 +7,7 @@
   <meta name="description" content="FOG Norway × Ghost Collective. A continuous mix with clickable track markers and Ghost Collective producer profiles.">
   <title>FOG Norway × Ghost Collective</title>
   <link rel="stylesheet" href="../style.css?v=20261104">
-  <link rel="stylesheet" href="norway.css?v=10">
+  <link rel="stylesheet" href="norway.css?v=11">
   <script src="player.bundle.js?v=9" defer></script>
 </head>
 <body class="norway">
@@ -48,8 +48,8 @@
     <clipPath id="waveform-played"><rect id="waveform-progress" width="0" height="100"/></clipPath>
   </defs>
   <use href="#waveform-bars" fill="#68859b"/>
-  <use href="#waveform-bars" fill="#e2bd7c" clip-path="url(#waveform-played)"/>
-  <line id="waveform-playhead" x1="0" x2="0" y1="0" y2="100" stroke="#ffd17e" vector-effect="non-scaling-stroke"/>
+  <use href="#waveform-bars" class="waveform-played" clip-path="url(#waveform-played)"/>
+  <line id="waveform-playhead" x1="0" x2="0" y1="0" y2="100" vector-effect="non-scaling-stroke"/>
 </svg>
 <!-- FOG:WAVEFORM:END -->
         <input id="seek" class="waveform-seek" type="range" min="0" max="5189.592" step="0.1" value="0" aria-label="Seek in the mix" aria-valuetext="00:00 of 86:29" disabled>

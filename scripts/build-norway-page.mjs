@@ -25,8 +25,8 @@ const waveform = `<svg id="waveform" viewBox="0 0 ${waveformWidth} 100" preserve
     <clipPath id="waveform-played"><rect id="waveform-progress" width="0" height="100"/></clipPath>
   </defs>
   <use href="#waveform-bars" fill="#68859b"/>
-  <use href="#waveform-bars" fill="#e2bd7c" clip-path="url(#waveform-played)"/>
-  <line id="waveform-playhead" x1="0" x2="0" y1="0" y2="100" stroke="#ffd17e" vector-effect="non-scaling-stroke"/>
+  <use href="#waveform-bars" class="waveform-played" clip-path="url(#waveform-played)"/>
+  <line id="waveform-playhead" x1="0" x2="0" y1="0" y2="100" vector-effect="non-scaling-stroke"/>
 </svg>`;
 const esc = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const markers = mix.tracks.map(track => {
