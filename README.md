@@ -52,11 +52,11 @@ The earlier Practice and episode-led atlas work was merged in PR #1 on 19 Septem
 
 ## Explore the atlas
 
-- **World:** clickable `FOG_JAP`, `FOG_MEX`, `FOG_KOR` , `FOG_FRA` and `FOG_CHN` labels represent the countries covered by the recordings. Country labels remain visible while rotating.
+- **World:** clickable `FOG_JAP`, `FOG_MEX`, `FOG_KOR` , `FOG_FRA` `FOG_CHN`, `FOG_UKR` and `FOG_NOR` labels represent the countries covered by the recordings. Country labels remain visible while rotating.
 - **Country:** as a country fills more of the view, labels and collectives appear. Their visibility depends on apparent country size and centering, not just a universal zoom threshold.
 - **Local scene:** the country label gives way to the main focus (bright gold), guest (medium brightness) and located producers (lower brightness). A small episode return button keeps the recording accessible. Producers are grouped by their actual home base, across all FOG episodes.
 - **Connections:** hovering or keyboard-focusing a label previews its network; clicking keeps that network lit. Located producers in the selected network display readable names; the local detail view also labels resident producers across all episodes. A new click replaces the selection; closing details clears it. Great-circle trajectories stop at the horizon. Unlocated endpoints do not generate invented map positions.
-- **Listening:** each country offers its two SoundCloud recordings. Play opens the official embedded player inside the page. The player stays mounted when selecting another node or changing zoom, and can be minimized or closed. Only an explicit play action changes its recording. Producer cards offer the specific recordings where they are credited.
+- **Listening:** country cards offer their published recordings. Norway opens its dedicated 16-track listening page; the other episodes provide main and guest SoundCloud recordings. Play opens the official embedded player inside the page. The player stays mounted when selecting another node or changing zoom, and can be minimized or closed. Only an explicit play action changes its recording. Producer cards offer the specific recordings where they are credited.
 
 The searchable list includes episodes, producers, labels and festivals, including entries without confirmed coordinates. Mouse drag, wheel, zoom buttons and touch pinch are supported.
 
@@ -64,13 +64,15 @@ The searchable list includes episodes, producers, labels and festivals, includin
 
 ## Data status
 
+12 December 2026: Ukraine adds its published selection (13 tracks) and Shjva guest mix (14 tracks), published on SoundCloud on 16 November. Norway links the existing 16-track Ghost Collective listening page. There is one Norway recording, with no assumed guest mix. Shjva’s Warsaw base is taken from the guest recording description. Unknown artist bases remain unlocated. Norway reuses existing artist identities and preserves named co-credits, Zuma Studio members and the Marco Shuttle remix credit; Ghost profile links describe profiles, not inferred representation or residence.
+
 3 November 2026: China adds 17 selection tracks and 15 guest tracks. Per-track credits preserve aliases, co-credits and the named remix role. A guest performance is not authorship of the guest tracklist. New unresolved locations remain searchable without coordinates.
 
 `atlas-data.json` separates country episodes, recordings, producer appearances, entity relationships and actual locations. `fog-data.json` is the preserved V0 archive; it is no longer used directly by the renderer.
 
-- Five country episodes and ten recordings, resolved from the [public FOG SoundCloud playlist](https://soundcloud.com/gilles_barberis/sets/fog).
+- Seven country episodes and thirteen recordings: twelve in the [public FOG SoundCloud playlist](https://soundcloud.com/gilles_barberis/sets/fog), plus the [Norway × Ghost Collective selection](https://gillesbarberis.github.io/FOG-map/norway/).
 - Every recording has its public URL, identifier, description and retrieval date. Appearance links are mapped from these tracklists. Main and guest recordings remain distinct; the absence of a guest tracklist is not filled with the main recording’s producers.
-- Cross-episode appearances include Piante Vive and Saphileaum (Mexico / Korea), ena b. (Mexico / Korea), Biocym (France / Korea), and Susumu Yokota (both Japan recordings).
+- Cross-episode appearances include Piante Vive and Saphileaum (Mexico / Korea), ena b. (Mexico / Korea / Norway), Biocym (France / Korea), and Susumu Yokota (both Japan recordings).
 - In the pre-China archive, 95 entities had map coordinates: 87 sourced, reported or editorially set positions and 8 inherited atlas positions. Country and regional precision is retained where a city is not established. Cards now link the available evidence; the [geography research register](research/artist-geography.md) retains evidence and editorial reasoning. WAV uses a Tokyo anchor with a Tokyo / Paris display and connections to both members; Asuna & Opitope uses Tokyo as an editorial inference.
 - A country episode anchor is representative cartography, not an artist address. V0 illustrative artist coordinates are not imported into the live geography. An artist’s appearance in an episode never establishes residence or nationality.
 - Each previously unlocated producer was researched through public profiles, releases, interviews and related sources. Unresolved cases retain explicit notes and source links in panels and search; no episode location is substituted for an artist base.
@@ -88,11 +90,13 @@ python3 scripts/sync-soundcloud.py
 python3 scripts/sync-soundcloud.py --write
 ```
 
-The first command only reports changes. The second updates existing public recording metadata locally after identity checks. It does not change SoundCloud, infer new tracklist relationships, or assign locations. New recordings require an editorial episode mapping. Public page metadata is a best-effort source and may change; the script fails without modifying the file if its required records cannot be resolved.
+The first command only reports changes. The Norway recording is kept separate and is not submitted to the SoundCloud synchronisation. The second updates existing public recording metadata locally after identity checks. It does not change SoundCloud, infer new tracklist relationships, or assign locations. New recordings require an editorial episode mapping. Public page metadata is a best-effort source and may change; the script fails without modifying the file if its required records cannot be resolved.
 
 A stable authenticated account integration is a separate application: SoundCloud currently requires app registration and OAuth authorization. It is not connected by this preview. See the [official API guide](https://developers.soundcloud.com/docs/api/guide).
 
 ## Validation
+
+12 December 2026: all 24 automated checks pass. Both Ukraine SoundCloud widgets played in the browser. The Norway episode and producer cards open the published 16-track player. Desktop and mobile viewport checks at 390px and 320px found no horizontal overflow; unknown locations remain labelled and unpinned. These are viewport simulations, not physical-device tests. The public metadata check resolves all twelve SoundCloud recordings with no changes or unmapped playlist entries.
 
 Run `node --test tests/*.test.js` (Node 18+) and `node --check app.js`. The tests cover referential integrity, distinct main/guest appearances, cross-country memberships, missing locations, country-specific semantic zoom and great-circle endpoints.
 

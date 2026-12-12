@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh public FOG recording metadata without credentials or account writes.
 
-Default: report changes. --write updates existing recordings after all eight
+Default: report changes. --write updates existing recordings after all SoundCloud recordings
 are resolved. Tracklist appearances and artist geography require editorial review.
 """
 import argparse
@@ -41,9 +41,10 @@ def main():
     playlist = next(x['data'] for x in hydration(fetch(PLAYLIST)) if x['hydratable'] == 'playlist')
     public_ids = {str(t['id']) for t in playlist['tracks']}
     tracks = {str(t['id']): t for t in playlist['tracks'] if t.get('title')}
+    recordings = [r for r in data['recordings'] if r.get('provider', 'soundcloud') == 'soundcloud']
     # The public playlist may expose only its first five full records.
     # Existing public permalinks resolve the remainder without private APIs.
-    for record in data['recordings']:
+    for record in recordings:
         if record['id'] not in public_ids:
             raise ValueError(f"Recording {record['id']} is no longer in the playlist; review required")
         if record['id'] not in tracks:
@@ -52,7 +53,7 @@ def main():
                 raise ValueError('Recording identity changed; no local data was updated')
             tracks[record['id']] = t
     changes = []
-    for record in data['recordings']:
+    for record in recordings:
         t = tracks[record['id']]
         for field, source in [('title', 'title'), ('url', 'permalink_url'), ('description', 'description')]:
             value = t.get(source) or ''
@@ -60,8 +61,8 @@ def main():
                 changes.append(f"{record['id']}: {field}")
                 record[field] = value
         record['checked_at'] = datetime.date.today().isoformat()
-    added = public_ids - {r['id'] for r in data['recordings']}
-    print(f"Resolved {len(data['recordings'])} recordings; {len(changes)} metadata changes.")
+    added = public_ids - {r['id'] for r in recordings}
+    print(f"Resolved {len(recordings)} SoundCloud recordings; {len(changes)} metadata changes.")
     for change in changes:
         print(change)
     if added:

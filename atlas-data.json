@@ -3,6 +3,47 @@
   "playlist": "https://soundcloud.com/gilles_barberis/sets/fog",
   "episodes": [
     {
+      "id": "FOG_NOR",
+      "name": "FOG Norway",
+      "country": "Norway",
+      "lat": 64.5,
+      "lon": 12.5,
+      "angularSpan": 16,
+      "anchor_note": "Representative country anchor for the episode’s editorial focus, not an artist or organisation address.",
+      "focusIds": [
+        "ghost-collective"
+      ],
+      "guestIds": [],
+      "recordingIds": [
+        "fog-norway-ghost"
+      ],
+      "source": "https://gillesbarberis.github.io/FOG-map/norway/",
+      "status": "published",
+      "added_at": "2026-12-12"
+    },
+    {
+      "id": "FOG_UKR",
+      "name": "FOG Ukraine",
+      "country": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
+      "angularSpan": 12,
+      "anchor_note": "Representative country anchor for the episode’s editorial focus, not an artist or organisation address.",
+      "focusIds": [
+        "shjva"
+      ],
+      "guestIds": [
+        "shjva"
+      ],
+      "recordingIds": [
+        "2436104214",
+        "2436122736"
+      ],
+      "source": "https://soundcloud.com/gilles_barberis/fog-ukraine",
+      "status": "published",
+      "added_at": "2026-12-12"
+    },
+    {
       "id": "FOG_CHN",
       "name": "FOG China",
       "country": "China",
@@ -116,7 +157,8 @@
       "url": "https://soundcloud.com/gilles_barberis/fog-japan",
       "role": "main",
       "description": "Asami’s Theme -  @tochigi-canopy\nPuppetmaster - Kenji Kawai on Miya Records\nAjal - @tasoko_daisuke on @liquiddropgroove\nWonderscape Numinous - @deep-step on @primary_colours_music\nTemperament - @ctafad on @melifera_records\nDirection - @ctafad on @oslated\nPomme - WAV (@wwata & @vvoiski ) on @delsinrecords\nSalvation - @iori927 & Tasoko on visionary recordings\nSearching - @wata on @kompakt\nNevilla - @hironori-takahashi on @kin-ben-label\nThe Opposite Shore - @sooishi on @sohaso\nTactile Drift - @herbalistekmusic on @ethosrecords\nSelf Replication (@brendonmoeller Remix) - @deep-step on @primary_colours_music\nTrip Eden - @susumuyokotaofficial on Skintone Records",
-      "checked_at": "2026-09-19"
+      "checked_at": "2026-09-19",
+      "provider": "soundcloud"
     },
     {
       "id": "2395019760",
@@ -124,7 +166,8 @@
       "url": "https://soundcloud.com/gilles_barberis/fog-japan-invites-yoichiro",
       "role": "guest",
       "description": "Forbidden Hawaiian Sound Service is a DJ and selector blending sounds from around the world into atmospheric sets spanning balearic,ambient,jazz,and dance music. While he was touring Europe we had the honour and the pleasure to have him recording a precious ambient set as an addendum to our pilot first FOG episode. \n\n@forbiddenhawaii\n\n\ntracklist \n\nUki Reflection - Sabi @sabi_records \nApplet W . You're me @yu_su @scottg_ailey\nGekkoh @susumuyokotaofficial\nThe Water Molecule - Asuna & Opitope @user-31962072 @user964125504 @chihei-hatakeyama\nChaparral - Total Blue @music-from-memory\nColored Air - 日向敏文 @toshifumihinata\nStrange Attractor  - 細野晴臣  @haruomihosono \nNavigations - 細野晴臣 @haruomihosono\nRising Moon - Inoue Kaoru @kaoru324\n波光 - 深草アキ @aki-fukakusa\nA Sea Of Love - Huerco S. @inciensorecs @huerco_s",
-      "checked_at": "2026-09-19"
+      "checked_at": "2026-09-19",
+      "provider": "soundcloud"
     },
     {
       "id": "2361045119",
@@ -132,7 +175,8 @@
       "url": "https://soundcloud.com/gilles_barberis/fog-mexico",
       "role": "main",
       "description": "music by @enabofficial @simonegattodj @javiermarimon @aionlazura  raptagog: @fred-small @koscoy @piante-vive  tadhe: @arturo-salerno  @avsluta @saphileaum hod: @951012 @eafhmlive @orcasilent @maxfigueroa_music @corellmusic  and molotov",
-      "checked_at": "2026-09-19"
+      "checked_at": "2026-09-19",
+      "provider": "soundcloud"
     },
     {
       "id": "2374096649",
@@ -140,7 +184,8 @@
       "url": "https://soundcloud.com/gilles_barberis/eafhm-x-fog-mexico-1",
       "role": "guest",
       "description": "",
-      "checked_at": "2026-09-19"
+      "checked_at": "2026-09-19",
+      "provider": "soundcloud"
     },
     {
       "id": "2375330147",
@@ -148,7 +193,8 @@
       "url": "https://soundcloud.com/gilles_barberis/fog-korea",
       "role": "main",
       "description": "FOG presents @oslated\n\n1. @piante-vive - Clorofilla [OSL040]\n2. @irina-kotik @gilleswasserman - 고요 [OSC009]\n3. @sanjib-4 - Angel's Entrance [HNL027]\n4. @v-a-y-u - 우주농담 [0SC009]\n5. @nightseaproject - w510 [HNC003]\n6. @doltzdeep - Kemuri [HNL019]\n7. Olorun @tristanboltz - Optical Node [OSL043]\n8. @adhemarmusic - Touching The Clouds [OSP004]\n9. Saša Delimar @inf001 - Too Far Away (HNL025]\n10. @nightseaproject - Park St [OSC010]\n11. @aspetuck - To Catch A Falling Leaf [OSL038]\n12. @sanjib-4 - Distant Communion [OSL008]\n13. Racco - 0b [HNL001]\n14. @saphileaum - 상상력 [OSC010]\n15. @oreste-music - 깊은밤 갑자기 [OSC010]",
-      "checked_at": "2026-09-19"
+      "checked_at": "2026-09-19",
+      "provider": "soundcloud"
     },
     {
       "id": "2396427804",
@@ -156,7 +202,8 @@
       "url": "https://soundcloud.com/gilles_barberis/fog-france-1",
       "role": "main",
       "description": "FOG presents @melifera_records\n\nThe Last Rays Before Nightfall @gaspard_polar\nWadis (Sauvage Dub Trio) @biocym @sauvage-dub-trio\nKan Bulak @vardaemusic\nSaloya @katodevidts\nGaia Horizon @vicecitybeats\nLaw of the Jungle @gaspard_polar\nBloom @jorgefons\nTipa (Sindh Remix) @orbinnun @Sindh \nNocturnal Squall @nawl_music\nAscending Through Leaves @caldera-caldera\nHawa @umanyazar\nJord @elisa-batti",
-      "checked_at": "2026-09-19"
+      "checked_at": "2026-09-19",
+      "provider": "soundcloud"
     },
     {
       "id": "2396433579",
@@ -166,7 +213,8 @@
       "description": "@nawl_music\n\"Glimmer and fade\" \nThis podcast is an interpretation of the alteration of time unique to the Vallée Électrique festival. Here, hours stretch out. The mind navigates between subaqueous immersion and shared waves. Captivated by the collective energy, the listener refuses to tune out, until collapsing from exhaustion. The mind then finds peace, in the wake of the last glimmer, like a candle going out.",
       "checked_at": "2026-09-19",
       "tracklist_status": "unavailable",
-      "tracklist_note": "No tracklist will be supplied; the guest recording remains available in full."
+      "tracklist_note": "No tracklist will be supplied; the guest recording remains available in full.",
+      "provider": "soundcloud"
     },
     {
       "id": "2374091774",
@@ -174,7 +222,8 @@
       "url": "https://soundcloud.com/gilles_barberis/recy-x-fog-korea",
       "role": "guest",
       "description": "Recy, based in Seoul, seamlessly weaves percussive elements with expansive, nature-inspired soundscapes. As a producer and DJ active in Korea’s underground scene, he crafts immersive experiences, translating raw, stimulating textures into a primal language for the dancefloor. With releases on highly respected labels, he continues to push the boundaries of his sonic identity.\n\n1. Material Things / Pike - Drums for Menelik [Intertoto Remix] [2024/12th Isle]\n2. @ellellellellellellellelle - Guardarsi Indietro [2019/Oslated]\n3. @mownofficial - Patience [2021/Circular Limited]\n4. @enabofficial - Liminal [2026/Secuencias Temporales]\n5. @marco_shuttle - I Fail. You Fall. [2017/Spazio Disponibile]\n6. @robert_istoc - Experience [2026/Qilla Records]\n7. @adampits - Plateau [2026/Fur:ther Sessions]\n8. dj-fix1 & earthdog_jek - Coyote Club (@humanspacemachine Remix) [2025/Earth Dog]\n9. @solarythm_deeptech_side  & @klara_vedis - Fragmentation reality [2021/Annulled Music]\n10. Dåggěr - Drift [2022/QEONE]\n11. @johnplazamusic - Azulejo [2026/Liquid Drop Groove]\n12. @batuuk & @donato-dozzy - Drift [2026/!K7 Records]\n13. @shoall - Median [2025/Animalia]\n14. @priori-ties - Sub Lux (Sansibar Remix) [2024/Kalahari Oyster Cult]\n15. @templerat - Cloud Ladder 雲梯 [2026/Buttheads]\n16. @biocym - Aeriform (w/ SHFT) [2026/space•lab]\n17. @Lyderlyderlyder - Helichrysum [2022/Jazz-o-Tech]\n18. @yingtuitive - blue [2025/Third Place]",
-      "checked_at": "2026-09-19"
+      "checked_at": "2026-09-19",
+      "provider": "soundcloud"
     },
     {
       "id": "2421761646",
@@ -298,7 +347,8 @@
           "role": "credited artist",
           "printed": "@shaoyanpeng - 02 Fall (Scene of Fu Gui’s bankrupt) self-released"
         }
-      ]
+      ],
+      "provider": "soundcloud"
     },
     {
       "id": "2421763074",
@@ -403,6 +453,337 @@
           "position": 15,
           "role": "credited artist",
           "printed": "aphasia - WISEFAKE"
+        }
+      ],
+      "provider": "soundcloud"
+    },
+    {
+      "id": "2436104214",
+      "title": "FOG Ukraine",
+      "url": "https://soundcloud.com/gilles_barberis/fog-ukraine",
+      "provider": "soundcloud",
+      "role": "main",
+      "description": "@kotra - The Dust Of Nihilism on @kvitnu\n\n@zavoloka - Anxiety @kvitnu\n\n@veralogdanidi - Water Bubble Floating In Space on @on-board-music\n\n@gnatenko - Aards on @rhythm-buro\n\n@gnatenko - Eh U on @kalaharioystercult\n\n@hiddenelement - Chasing Time self released\n\nThe Saling Oystreman @shjva @ilya-semashkevich - Run Deep and Long on @rhythm-buro\n\n@shjva - Cloudhopping on @warningberlin\n\nSurie @davidsurie - The Cave on @kashtan_ukraine\n\n@asyncronousduo - Hegelian Dialectics on @rhythm-buro\n\n@andriy_k - Porpoise\n\nnanich @sunchase - That Was a Long Day @rhythm-buro\n\n@ujif_notfound - Nokturne by Shi_Syn_Fi @kvitnu",
+      "published_at": "2026-11-16T20:00:34Z",
+      "checked_at": "2026-12-12",
+      "credits": [
+        {
+          "nodeId": "kotra",
+          "position": 1,
+          "role": "credited artist",
+          "printed": "@kotra - The Dust Of Nihilism on @kvitnu"
+        },
+        {
+          "nodeId": "zavoloka",
+          "position": 2,
+          "role": "credited artist",
+          "printed": "@zavoloka - Anxiety @kvitnu"
+        },
+        {
+          "nodeId": "vera-logdanidi",
+          "position": 3,
+          "role": "credited artist",
+          "printed": "@veralogdanidi - Water Bubble Floating In Space on @on-board-music"
+        },
+        {
+          "nodeId": "gnatenko",
+          "position": 4,
+          "role": "credited artist",
+          "printed": "@gnatenko - Aards on @rhythm-buro"
+        },
+        {
+          "nodeId": "gnatenko",
+          "position": 5,
+          "role": "credited artist",
+          "printed": "@gnatenko - Eh U on @kalaharioystercult"
+        },
+        {
+          "nodeId": "hidden-element",
+          "position": 6,
+          "role": "credited artist",
+          "printed": "@hiddenelement - Chasing Time self released"
+        },
+        {
+          "nodeId": "shjva",
+          "position": 7,
+          "role": "credited artist",
+          "printed": "The Saling Oystreman @shjva @ilya-semashkevich - Run Deep and Long on @rhythm-buro"
+        },
+        {
+          "nodeId": "ilya-semashkevich",
+          "position": 7,
+          "role": "credited artist",
+          "printed": "The Saling Oystreman @shjva @ilya-semashkevich - Run Deep and Long on @rhythm-buro"
+        },
+        {
+          "nodeId": "shjva",
+          "position": 8,
+          "role": "credited artist",
+          "printed": "@shjva - Cloudhopping on @warningberlin"
+        },
+        {
+          "nodeId": "surie",
+          "position": 9,
+          "role": "credited artist",
+          "printed": "Surie @davidsurie - The Cave on @kashtan_ukraine"
+        },
+        {
+          "nodeId": "asyncronous",
+          "position": 10,
+          "role": "credited artist",
+          "printed": "@asyncronousduo - Hegelian Dialectics on @rhythm-buro"
+        },
+        {
+          "nodeId": "andriy-k",
+          "position": 11,
+          "role": "credited artist",
+          "printed": "@andriy_k - Porpoise"
+        },
+        {
+          "nodeId": "nanich",
+          "position": 12,
+          "role": "credited artist",
+          "printed": "nanich @sunchase - That Was a Long Day @rhythm-buro"
+        },
+        {
+          "nodeId": "ujif-notfound",
+          "position": 13,
+          "role": "credited artist",
+          "printed": "@ujif_notfound - Nokturne by Shi_Syn_Fi @kvitnu"
+        }
+      ]
+    },
+    {
+      "id": "2436122736",
+      "title": "FOG Ukraine invites Shjva",
+      "url": "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva",
+      "provider": "soundcloud",
+      "role": "guest",
+      "description": "Shjva\nUkraine raised, Warsaw based\n\nTracklist:\nKonketsu & The Automatic Message - Lambertia Formosa\nAlec Empire - ce:isir\nFrequency Surreal - Part 1\nWagon Christ - Phora Ride\ndigitalis - inromation channel\nSETI - Fragment.05\nPwog - True\nNikolaienko - Blue Soup\nstasis - relief\nSenking - Pell-Mell\nTetelepta - Opveld\nSierra Romeo - Dayszoom\nEnded - Sleep Phase\nRas Command - Slippin’",
+      "published_at": "2026-11-16T20:00:14Z",
+      "checked_at": "2026-12-12",
+      "credits": [
+        {
+          "nodeId": "konketsu",
+          "position": 1,
+          "role": "credited artist",
+          "printed": "Konketsu & The Automatic Message - Lambertia Formosa"
+        },
+        {
+          "nodeId": "the-automatic-message",
+          "position": 1,
+          "role": "credited artist",
+          "printed": "Konketsu & The Automatic Message - Lambertia Formosa"
+        },
+        {
+          "nodeId": "alec-empire",
+          "position": 2,
+          "role": "credited artist",
+          "printed": "Alec Empire - ce:isir"
+        },
+        {
+          "nodeId": "frequency-surreal",
+          "position": 3,
+          "role": "credited artist",
+          "printed": "Frequency Surreal - Part 1"
+        },
+        {
+          "nodeId": "wagon-christ",
+          "position": 4,
+          "role": "credited artist",
+          "printed": "Wagon Christ - Phora Ride"
+        },
+        {
+          "nodeId": "digitalis",
+          "position": 5,
+          "role": "credited artist",
+          "printed": "digitalis - inromation channel"
+        },
+        {
+          "nodeId": "seti",
+          "position": 6,
+          "role": "credited artist",
+          "printed": "SETI - Fragment.05"
+        },
+        {
+          "nodeId": "pwog",
+          "position": 7,
+          "role": "credited artist",
+          "printed": "Pwog - True"
+        },
+        {
+          "nodeId": "nikolaienko",
+          "position": 8,
+          "role": "credited artist",
+          "printed": "Nikolaienko - Blue Soup"
+        },
+        {
+          "nodeId": "stasis",
+          "position": 9,
+          "role": "credited artist",
+          "printed": "stasis - relief"
+        },
+        {
+          "nodeId": "senking",
+          "position": 10,
+          "role": "credited artist",
+          "printed": "Senking - Pell-Mell"
+        },
+        {
+          "nodeId": "tetelepta",
+          "position": 11,
+          "role": "credited artist",
+          "printed": "Tetelepta - Opveld"
+        },
+        {
+          "nodeId": "sierra-romeo",
+          "position": 12,
+          "role": "credited artist",
+          "printed": "Sierra Romeo - Dayszoom"
+        },
+        {
+          "nodeId": "ended",
+          "position": 13,
+          "role": "credited artist",
+          "printed": "Ended - Sleep Phase"
+        },
+        {
+          "nodeId": "ras-command",
+          "position": 14,
+          "role": "credited artist",
+          "printed": "Ras Command - Slippin’"
+        }
+      ]
+    },
+    {
+      "id": "fog-norway-ghost",
+      "title": "FOG Norway × Ghost Collective",
+      "url": "https://gillesbarberis.github.io/FOG-map/norway/",
+      "provider": "fog",
+      "role": "main",
+      "description": "FOG Norway × Ghost Collective. A 16-track selection with interactive cue points, producer profiles and release details.",
+      "checked_at": "2026-12-12",
+      "track_count": 16,
+      "credits": [
+        {
+          "nodeId": "laura-mrls",
+          "position": 1,
+          "role": "credited artist",
+          "printed": "Laura MRLS — Nebel · Unreleased"
+        },
+        {
+          "nodeId": "gilles-barberis",
+          "position": 2,
+          "role": "credited artist",
+          "printed": "Gilles Barberis — Mèniére n.5 · Unreleased"
+        },
+        {
+          "nodeId": "ars-ne-martinet",
+          "position": 3,
+          "role": "credited artist",
+          "printed": "Arsène Martinet — Dévoile · Unreleased"
+        },
+        {
+          "nodeId": "sebastian-russell",
+          "position": 4,
+          "role": "credited artist",
+          "printed": "Sebastian Russell — Sabotage · Unreleased"
+        },
+        {
+          "nodeId": "solarythm",
+          "position": 5,
+          "role": "credited artist",
+          "printed": "Solarythm — Rin · Forthcoming on Melifera"
+        },
+        {
+          "nodeId": "tomo",
+          "position": 6,
+          "role": "credited artist",
+          "printed": "TOMO — Rotor Garden · Oslated · OSL044 · 19 October 2026"
+        },
+        {
+          "nodeId": "FOG Korea-7",
+          "position": 7,
+          "role": "credited artist",
+          "printed": "Adhémar — The Sunken Seed · Northallsen Records · CONTINUANCE · 10 November 2026"
+        },
+        {
+          "nodeId": "rogi",
+          "position": 8,
+          "role": "credited artist",
+          "printed": "Rogi & Gilles Barberis — 40.R+G.91 · Unreleased"
+        },
+        {
+          "nodeId": "gilles-barberis",
+          "position": 8,
+          "role": "credited artist",
+          "printed": "Rogi & Gilles Barberis — 40.R+G.91 · Unreleased"
+        },
+        {
+          "nodeId": "FOG Mexico-0",
+          "position": 9,
+          "role": "credited artist",
+          "printed": "ena b. — ID · Unreleased"
+        },
+        {
+          "nodeId": "hidolas",
+          "position": 10,
+          "role": "credited artist",
+          "printed": "Hidolas — Stone 9 · Forthcoming on Thama Series"
+        },
+        {
+          "nodeId": "donija",
+          "position": 11,
+          "role": "credited artist",
+          "printed": "Donija — OCHRE · Unreleased"
+        },
+        {
+          "nodeId": "vera-logdanidi",
+          "position": 12,
+          "role": "credited artist",
+          "printed": "Vera Logdanidi — Keep Bleeding (Marco Shuttle Remix) · Rhythm Büro · RB014 · 30 November 2026"
+        },
+        {
+          "nodeId": "marco-shuttle",
+          "position": 12,
+          "role": "remixer",
+          "printed": "Vera Logdanidi — Keep Bleeding (Marco Shuttle Remix) · Rhythm Büro · RB014 · 30 November 2026"
+        },
+        {
+          "nodeId": "kalumet",
+          "position": 13,
+          "role": "credited artist",
+          "printed": "Kalumet — Dark Light II · Self-released · Dark Light (Variations 01) · 4 December 2026"
+        },
+        {
+          "nodeId": "sebastian-russell",
+          "position": 14,
+          "role": "credited artist",
+          "printed": "Sebastian Russell — Rupture · Unreleased"
+        },
+        {
+          "nodeId": "abo-abo",
+          "position": 15,
+          "role": "credited artist",
+          "printed": "Abo Abo — Eon · Forthcoming on DE RIO"
+        },
+        {
+          "nodeId": "zuma-studio",
+          "position": 16,
+          "role": "credited artist",
+          "printed": "Zuma Studio — Unity SQ · Forthcoming on E2E8"
+        },
+        {
+          "nodeId": "gilles-barberis",
+          "position": 16,
+          "role": "project member",
+          "printed": "Zuma Studio — Unity SQ · Forthcoming on E2E8 · Gilles Barberis & Lizard"
+        },
+        {
+          "nodeId": "lizard",
+          "position": 16,
+          "role": "project member",
+          "printed": "Zuma Studio — Unity SQ · Forthcoming on E2E8 · Gilles Barberis & Lizard"
         }
       ]
     }
@@ -581,7 +962,8 @@
       "sources": [],
       "appearances": [
         "2361045119",
-        "2374091774"
+        "2374091774",
+        "fog-norway-ghost"
       ],
       "location": {
         "city": "Lisbon",
@@ -600,7 +982,8 @@
       ],
       "appearance_sources": [
         "https://soundcloud.com/gilles_barberis/fog-mexico",
-        "https://soundcloud.com/gilles_barberis/recy-x-fog-korea"
+        "https://soundcloud.com/gilles_barberis/recy-x-fog-korea",
+        "https://gillesbarberis.github.io/FOG-map/norway/"
       ],
       "geography_research": {
         "checked_at": "2026-09-19",
@@ -609,7 +992,13 @@
           "https://soundcloud.com/enabofficial"
         ],
         "note": ""
-      }
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/ena-b"
+        }
+      ]
     },
     {
       "id": "FOG Mexico-1",
@@ -1319,7 +1708,8 @@
       "verification_status": "pending",
       "sources": [],
       "appearances": [
-        "2375330147"
+        "2375330147",
+        "fog-norway-ghost"
       ],
       "location": {
         "city": "Paris",
@@ -1334,7 +1724,8 @@
         "checked_at": "2026-09-19"
       },
       "appearance_sources": [
-        "https://soundcloud.com/gilles_barberis/fog-korea"
+        "https://soundcloud.com/gilles_barberis/fog-korea",
+        "https://gillesbarberis.github.io/FOG-map/norway/"
       ],
       "geography_research": {
         "checked_at": "2026-09-19",
@@ -1343,7 +1734,13 @@
           "https://soundcloud.com/adhemarmusic"
         ],
         "note": ""
-      }
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/adhemar"
+        }
+      ]
     },
     {
       "id": "FOG Korea-8",
@@ -2930,12 +3327,14 @@
         "note": ""
       },
       "appearances": [
-        "2374091774"
+        "2374091774",
+        "fog-norway-ghost"
       ],
       "verification_status": "pending",
       "sources": [],
       "appearance_sources": [
-        "https://soundcloud.com/gilles_barberis/recy-x-fog-korea"
+        "https://soundcloud.com/gilles_barberis/recy-x-fog-korea",
+        "https://gillesbarberis.github.io/FOG-map/norway/"
       ],
       "geography_research": {
         "checked_at": "2026-09-19",
@@ -3140,12 +3539,14 @@
         "note": ""
       },
       "appearances": [
-        "2374091774"
+        "2374091774",
+        "fog-norway-ghost"
       ],
       "verification_status": "pending",
       "sources": [],
       "appearance_sources": [
-        "https://soundcloud.com/gilles_barberis/recy-x-fog-korea"
+        "https://soundcloud.com/gilles_barberis/recy-x-fog-korea",
+        "https://gillesbarberis.github.io/FOG-map/norway/"
       ],
       "geography_research": {
         "checked_at": "2026-09-19",
@@ -3154,7 +3555,13 @@
           "https://soundcloud.com/deep-space-series/dss-099-solarythm"
         ],
         "note": ""
-      }
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/solarythm"
+        }
+      ]
     },
     {
       "id": "klara-vedis",
@@ -4191,6 +4598,1015 @@
         ],
         "note": "Tracklist credit; the episode country does not establish an artist base."
       }
+    },
+    {
+      "id": "kotra",
+      "type": "artist",
+      "name": "Kotra",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "zavoloka",
+      "type": "artist",
+      "name": "Zavoloka",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "vera-logdanidi",
+      "type": "artist",
+      "name": "Vera Logdanidi",
+      "appearances": [
+        "2436104214",
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine",
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/vera-logdanidi"
+        }
+      ]
+    },
+    {
+      "id": "gnatenko",
+      "type": "artist",
+      "name": "Gnatenko",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "hidden-element",
+      "type": "artist",
+      "name": "Hidden Element",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "shjva",
+      "type": "artist",
+      "name": "Shjva",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": {
+        "city": "Warsaw",
+        "country": "Poland",
+        "lat": 52.2297,
+        "lon": 21.0122,
+        "precision": "city",
+        "status": "reported",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "checked_at": "2026-12-12"
+      },
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "reported",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "The published guest description states Ukraine raised, Warsaw based. The episode country is not the artist base."
+      }
+    },
+    {
+      "id": "ilya-semashkevich",
+      "type": "artist",
+      "name": "Ilya Semashkevich",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "surie",
+      "type": "artist",
+      "name": "Surie",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "asyncronous",
+      "type": "artist",
+      "name": "Asyncronous",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "andriy-k",
+      "type": "artist",
+      "name": "Andriy K",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "nanich",
+      "type": "artist",
+      "name": "nanich",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "ujif-notfound",
+      "type": "artist",
+      "name": "Ujif Notfound",
+      "appearances": [
+        "2436104214"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "konketsu",
+      "type": "artist",
+      "name": "Konketsu",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "the-automatic-message",
+      "type": "artist",
+      "name": "The Automatic Message",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "alec-empire",
+      "type": "artist",
+      "name": "Alec Empire",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "frequency-surreal",
+      "type": "artist",
+      "name": "Frequency Surreal",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "wagon-christ",
+      "type": "artist",
+      "name": "Wagon Christ",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "digitalis",
+      "type": "artist",
+      "name": "digitalis",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "seti",
+      "type": "artist",
+      "name": "SETI",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "pwog",
+      "type": "artist",
+      "name": "Pwog",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "nikolaienko",
+      "type": "artist",
+      "name": "Nikolaienko",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "stasis",
+      "type": "artist",
+      "name": "stasis",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "senking",
+      "type": "artist",
+      "name": "Senking",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "tetelepta",
+      "type": "artist",
+      "name": "Tetelepta",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "sierra-romeo",
+      "type": "artist",
+      "name": "Sierra Romeo",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "ended",
+      "type": "artist",
+      "name": "Ended",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "ras-command",
+      "type": "artist",
+      "name": "Ras Command",
+      "appearances": [
+        "2436122736"
+      ],
+      "appearance_sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine-invites-shjva"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "kvitnu",
+      "type": "label",
+      "name": "Kvitnu",
+      "appearances": [],
+      "appearance_sources": [],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Public label profile",
+          "url": "https://soundcloud.com/kvitnu"
+        }
+      ]
+    },
+    {
+      "id": "rhythm-b-ro",
+      "type": "label",
+      "name": "Rhythm Büro",
+      "appearances": [],
+      "appearance_sources": [],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://soundcloud.com/gilles_barberis/fog-ukraine"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Public label profile",
+          "url": "https://soundcloud.com/rhythm-buro"
+        }
+      ]
+    },
+    {
+      "id": "ghost-collective",
+      "type": "collective",
+      "name": "Ghost Collective",
+      "appearances": [],
+      "appearance_sources": [],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost Collective",
+          "url": "https://ghost-collective.com/"
+        }
+      ]
+    },
+    {
+      "id": "laura-mrls",
+      "type": "artist",
+      "name": "Laura MRLS",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/laura-mrls"
+        }
+      ]
+    },
+    {
+      "id": "gilles-barberis",
+      "type": "artist",
+      "name": "Gilles Barberis",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/gilles-barberis"
+        }
+      ]
+    },
+    {
+      "id": "ars-ne-martinet",
+      "type": "artist",
+      "name": "Arsène Martinet",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/arsene-martinet"
+        }
+      ]
+    },
+    {
+      "id": "sebastian-russell",
+      "type": "artist",
+      "name": "Sebastian Russell",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/sebastian-russell"
+        }
+      ]
+    },
+    {
+      "id": "tomo",
+      "type": "artist",
+      "name": "TOMO",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/tomo"
+        }
+      ]
+    },
+    {
+      "id": "rogi",
+      "type": "artist",
+      "name": "Rogi",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/rogi"
+        }
+      ]
+    },
+    {
+      "id": "hidolas",
+      "type": "artist",
+      "name": "Hidolas",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/hidolas"
+        }
+      ]
+    },
+    {
+      "id": "donija",
+      "type": "artist",
+      "name": "Donija",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/donija"
+        }
+      ]
+    },
+    {
+      "id": "kalumet",
+      "type": "artist",
+      "name": "Kalumet",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/kalumet"
+        }
+      ]
+    },
+    {
+      "id": "abo-abo",
+      "type": "artist",
+      "name": "Abo Abo",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      },
+      "links": [
+        {
+          "label": "Ghost profile",
+          "url": "https://ghost-collective.com/abo-abo"
+        }
+      ]
+    },
+    {
+      "id": "zuma-studio",
+      "type": "artist",
+      "name": "Zuma Studio",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
+    },
+    {
+      "id": "lizard",
+      "type": "artist",
+      "name": "Lizard",
+      "appearances": [
+        "fog-norway-ghost"
+      ],
+      "appearance_sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "location": null,
+      "verification_status": "pending",
+      "sources": [],
+      "geography_research": {
+        "status": "unresolved",
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://gillesbarberis.github.io/FOG-map/norway/"
+        ],
+        "note": "A recording credit or public profile does not establish a home base. No country-episode coordinates are assigned."
+      }
     }
   ],
   "relations": [
@@ -4741,6 +6157,270 @@
       ],
       "evidence": "Telekinetic Coercion — Commemorative Compilation [ST100A]",
       "checked_at": "2026-09-20"
+    },
+    {
+      "source": "kotra",
+      "target": "kvitnu",
+      "kind": "released_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "evidence": "@kotra - The Dust Of Nihilism on @kvitnu",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "zavoloka",
+      "target": "kvitnu",
+      "kind": "released_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "evidence": "@zavoloka - Anxiety @kvitnu",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "ujif-notfound",
+      "target": "kvitnu",
+      "kind": "released_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "evidence": "@ujif_notfound - Nokturne by Shi_Syn_Fi @kvitnu",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "gnatenko",
+      "target": "rhythm-b-ro",
+      "kind": "released_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "evidence": "@gnatenko - Aards on @rhythm-buro",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "shjva",
+      "target": "rhythm-b-ro",
+      "kind": "released_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "evidence": "The Saling Oystreman @shjva @ilya-semashkevich - Run Deep and Long on @rhythm-buro",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "ilya-semashkevich",
+      "target": "rhythm-b-ro",
+      "kind": "released_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "evidence": "The Saling Oystreman @shjva @ilya-semashkevich - Run Deep and Long on @rhythm-buro",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "asyncronous",
+      "target": "rhythm-b-ro",
+      "kind": "released_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "evidence": "@asyncronousduo - Hegelian Dialectics on @rhythm-buro",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "nanich",
+      "target": "rhythm-b-ro",
+      "kind": "released_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://soundcloud.com/gilles_barberis/fog-ukraine"
+      ],
+      "evidence": "nanich @sunchase - That Was a Long Day @rhythm-buro",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "laura-mrls",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/laura-mrls"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "gilles-barberis",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/gilles-barberis"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "ars-ne-martinet",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/arsene-martinet"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "sebastian-russell",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/sebastian-russell"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "solarythm",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/solarythm"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "tomo",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/tomo"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "FOG Korea-7",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/adhemar"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "rogi",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/rogi"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "FOG Mexico-0",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/ena-b"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "hidolas",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/hidolas"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "donija",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/donija"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "vera-logdanidi",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/vera-logdanidi"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "kalumet",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/kalumet"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "abo-abo",
+      "target": "ghost-collective",
+      "kind": "profile_on",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://ghost-collective.com/abo-abo"
+      ],
+      "evidence": "Public producer profile linked from the Norway selection.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "gilles-barberis",
+      "target": "zuma-studio",
+      "kind": "member_of",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "evidence": "Gilles Barberis & Lizard — Zuma Studio, Unity SQ.",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "source": "lizard",
+      "target": "zuma-studio",
+      "kind": "member_of",
+      "verification_status": "source_confirmed",
+      "sources": [
+        "https://gillesbarberis.github.io/FOG-map/norway/"
+      ],
+      "evidence": "Gilles Barberis & Lizard — Zuma Studio, Unity SQ.",
+      "checked_at": "2026-12-12"
     }
   ],
   "hub": {
@@ -4760,5 +6440,6 @@
       ],
       "checked_at": "2026-09-20"
     }
-  }
+  },
+  "updated_at": "2026-12-12"
 }

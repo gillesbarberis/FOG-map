@@ -4,9 +4,9 @@ const fs=require('node:fs');
 const M=require('../atlas-model.js');
 const data=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'../atlas-data.json'),'utf8'));
 const graph=M.create(data);
-test('all references resolve, and every country has two different recordings',()=>{
+test('all references resolve, and every country has distinct published recordings',()=>{
   assert.equal(new Set(graph.all.map(n=>n.id)).size,graph.all.length);
-  for(const ep of graph.episodes){assert.equal(new Set(ep.recordingIds).size,2);ep.recordingIds.forEach(id=>assert.ok(graph.recordings[id]));[...ep.focusIds,...ep.guestIds].forEach(id=>assert.ok(graph.byId[id]));}
+  for(const ep of graph.episodes){assert.ok(ep.recordingIds.length>0);assert.equal(new Set(ep.recordingIds).size,ep.recordingIds.length);ep.recordingIds.forEach(id=>assert.ok(graph.recordings[id]));[...ep.focusIds,...ep.guestIds].forEach(id=>assert.ok(graph.byId[id]));}
   graph.edges.forEach(e=>{assert.ok(graph.byId[e.source]);assert.ok(graph.byId[e.target]);});
   graph.nodes.forEach(n=>n.appearances.forEach(id=>assert.ok(graph.recordings[id])));
 });
@@ -17,7 +17,7 @@ test('episode country never supplies missing producer coordinates',()=>{
   assert.equal(graph.byId['FOG Mexico-0'].country,'Portugal');
 });
 test('a producer can connect to several episodes without changing their location',()=>{
-  const n=graph.byId['FOG Mexico-0'];assert.deepEqual(graph.episodeIds(n).sort(),['FOG_KOR','FOG_MEX']);
+  const n=graph.byId['FOG Mexico-0'];assert.deepEqual(graph.episodeIds(n).sort(),['FOG_KOR','FOG_MEX','FOG_NOR']);
   const network=graph.network(n.id);assert.ok(network.nodeIds.has('FOG_KOR'));assert.ok(network.nodeIds.has('FOG_MEX'));assert.ok(network.nodeIds.has('st'));
 });
 test('Japan main and guest players are assigned from the actual tracklist',()=>{
@@ -25,7 +25,7 @@ test('Japan main and guest players are assigned from the actual tracklist',()=>{
   assert.deepEqual(graph.recordingIds(graph.byId['FOG Japan-12']).sort(),['2361046511','2395019760']);
 });
 test('a France-based artist from the Korea tracklist remains in France',()=>{
-  const n=graph.byId['FOG Korea-7'];assert.equal(n.city,'Paris');assert.deepEqual(graph.episodeIds(n),['FOG_KOR']);
+  const n=graph.byId['FOG Korea-7'];assert.equal(n.city,'Paris');assert.deepEqual(graph.episodeIds(n).sort(),['FOG_KOR','FOG_NOR']);
 });
 test('semantic detail requires country scale and centering',()=>{
   const ep=graph.byId.FOG_FRA,c={yaw:-ep.lon*Math.PI/180,pitch:ep.lat*Math.PI/180};
@@ -81,7 +81,7 @@ test('Korea tracklist and cross-label releases stay distinct',()=>{
   }
   assert.ok(has('solarythm','melifera'));
   assert.ok(has('dagger','st'));
-  assert.deepEqual(graph.episodeIds(graph.byId.solarythm),['FOG_KOR']);
+  assert.deepEqual(graph.episodeIds(graph.byId.solarythm).sort(),['FOG_KOR','FOG_NOR']);
   assert.deepEqual(graph.episodeIds(graph.byId.dagger),['FOG_KOR']);
 });
 
@@ -112,7 +112,7 @@ test('France episode reveals its cross-label network without expanding the entir
   assert.ok(!net.nodeIds.has('dagger'));
   assert.ok(!net.nodeIds.has('yingtuitive'));
   assert.ok(!graph.network('solarythm').nodeIds.has('FOG France-1'));
-  assert.deepEqual(graph.episodeIds(graph.byId.solarythm),['FOG_KOR']);
+  assert.deepEqual(graph.episodeIds(graph.byId.solarythm).sort(),['FOG_KOR','FOG_NOR']);
 });
 
 
@@ -141,4 +141,48 @@ test('China guest performance, tracklist credit and base remain distinct',()=>{
  assert.ok(graph.episodeIds(cross).includes('FOG_JAP')&&graph.episodeIds(cross).includes('FOG_CHN'));
  const rec=graph.recordings[ep.recordingIds[0]];assert.equal(rec.credits.filter(c=>c.nodeId===cross.id).length,2);
  for(const id of ep.recordingIds)for(const c of graph.recordings[id].credits)assert.ok(graph.byId[c.nodeId].appearances.includes(id));
+});
+
+test('Ukraine separates the guest performance, track credits and Warsaw base',()=>{
+  const ep=graph.byId.FOG_UKR,guest=graph.byId.shjva;
+  assert.deepEqual(ep.recordingIds,['2436104214','2436122736']);
+  assert.equal(guest.city,'Warsaw');assert.equal(guest.country,'Poland');
+  assert.deepEqual(guest.appearances,['2436104214']);
+  assert.deepEqual(graph.recordingIds(guest).sort(),[...ep.recordingIds].sort());
+  const main=graph.recordings[ep.recordingIds[0]],mix=graph.recordings[ep.recordingIds[1]];
+  assert.equal(new Set(main.credits.map(c=>c.position)).size,13);
+  assert.equal(new Set(mix.credits.map(c=>c.position)).size,14);
+  assert.equal(mix.credits.filter(c=>c.nodeId==='shjva').length,0);
+  assert.equal(main.credits.filter(c=>c.nodeId==='gnatenko').length,2);
+  assert.equal(main.credits.filter(c=>c.position===7).length,2);
+});
+
+test('Norway uses its published player and retains project, coauthor and remix credits',()=>{
+  const ep=graph.byId.FOG_NOR,rec=graph.recordings[ep.recordingIds[0]];
+  assert.equal(ep.recordingIds.length,1);assert.deepEqual(ep.guestIds,[]);
+  assert.equal(rec.provider,'fog');assert.equal(rec.url,'https://gillesbarberis.github.io/FOG-map/norway/');
+  assert.equal(new Set(rec.credits.map(c=>c.position)).size,16);
+  const tracks=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'../norway/mix.json'),'utf8')).tracks;
+  for(const t of tracks)for(const p of t.producers){
+    const n=graph.nodes.find(n=>n.name===p.name);assert.ok(n,p.name);
+    assert.ok(rec.credits.some(c=>c.position===t.id&&c.nodeId===n.id),p.name);
+  }
+  assert.deepEqual(rec.credits.filter(c=>c.position===16).map(c=>graph.byId[c.nodeId].name).sort(),['Gilles Barberis','Lizard','Zuma Studio']);
+  assert.equal(rec.credits.find(c=>c.nodeId==='marco-shuttle').role,'remixer');
+  assert.match(rec.credits.find(c=>c.position===9).printed,/ena b\. — ID/);
+  assert.ok(graph.episodeIds(graph.byId['vera-logdanidi']).includes('FOG_UKR'));
+  assert.equal(graph.selectionId('ghost-collective'),'FOG_NOR');
+});
+
+test('new recording appearances have source credits; unresolved locations never acquire country pins',()=>{
+  for(const id of ['2436104214','2436122736','fog-norway-ghost']){
+    const rec=graph.recordings[id];
+    for(const c of rec.credits){assert.ok(graph.byId[c.nodeId].appearances.includes(id));assert.ok(graph.byId[c.nodeId].appearance_sources.includes(rec.url));}
+    for(const n of graph.nodes.filter(n=>n.appearances.includes(id))){
+      assert.ok(rec.credits.some(c=>c.nodeId===n.id));
+      if(!n.location){assert.equal(M.located(n),false);assert.equal(n.geography_research.status,'unresolved');}
+    }
+  }
+  assert.equal(data.recordings.filter(r=>r.provider==='soundcloud').length,12);
+  assert.equal(data.recordings.filter(r=>r.provider==='fog').length,1);
 });
