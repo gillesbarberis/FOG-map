@@ -104,7 +104,7 @@ MapLibre verification (2026-11-04): globe and country navigation; Berlin and Bol
 
 [Open the Norway listening page](https://gillesbarberis.github.io/FOG-map/norway/). The page follows the atlas design and links back to it. Its audio waveform, three-lane timeline and full tracklist use sixteen cue points extracted from the original Ableton arrangement, including tempo changes. Producer names open the corresponding Ghost profiles; timecodes seek within the continuous mix. See [the player notes](norway/README.md) for audio hosting and timing provenance.
 
-Audio publication is pending upload of the original MP3 as a GitHub release asset. Until its public URL is added to `norway/mix.json`, the public page displays a coming-soon message and leaves the producer profiles available. Local preview can use the ignored `norway/audio/fog_norway.mp3` file.
+The [original MP3](https://github.com/gillesbarberis/FOG-map/releases/download/fog-norway-audio/fog_norway.mp3) is hosted as a GitHub release asset and streams directly in the player. The published asset matches the source file byte for byte (SHA-256 recorded in `norway/mix.json`).
 
 Settings → Pages → Deploy from a branch → main → / (root). Relative paths support https://gillesbarberis.github.io/FOG-map/.
 

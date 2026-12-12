@@ -214,7 +214,7 @@ new ResizeObserver(() => drawWaveform(Number(seek.value))).observe(canvas);
 
 async function initialize() {
   try {
-    const response = await fetch('./mix.json');
+    const response = await fetch('./mix.json', { cache: 'no-store' });
     if (!response.ok) throw new Error('Mix metadata unavailable');
     mix = await response.json();
     sourceUrl = mix.audioUrl || (['127.0.0.1', 'localhost'].includes(location.hostname) ? './audio/fog_norway.mp3' : null);
