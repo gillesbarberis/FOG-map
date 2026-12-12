@@ -7,8 +7,8 @@
   <meta name="description" content="FOG Norway × Ghost Collective. A continuous mix with clickable track markers and Ghost Collective producer profiles.">
   <title>FOG Norway × Ghost Collective</title>
   <link rel="stylesheet" href="../style.css?v=20261104">
-  <link rel="stylesheet" href="norway.css?v=4">
-  <script src="player.bundle.js?v=5" defer></script>
+  <link rel="stylesheet" href="norway.css?v=6">
+  <script src="player.bundle.js?v=6" defer></script>
 </head>
 <body class="norway">
   <a class="skip-link" href="#listening">Skip to player</a>
@@ -37,7 +37,7 @@
           <label class="volume-label" for="volume">Volume<input id="volume" type="range" min="0" max="1" step="0.01" value="1"></label>
         </div>
         <div class="waveform-wrap"><canvas id="waveform" aria-hidden="true"></canvas><input id="seek" class="waveform-seek" type="range" min="0" max="5189.592" step="0.1" value="0" aria-label="Seek in the mix" aria-valuetext="00:00 of 86:29" disabled></div>
-        <div class="waveform-caption"><span>00:00</span><p>Click a dot for track details</p><span>86:29</span></div>
+        <div class="waveform-caption"><span>00:00</span><p>Click a dot to explore the producer</p><span>86:29</span></div>
       </div>
       <div id="marker-area" class="marker-area">
         <div id="track-markers" class="track-markers" role="group" aria-label="Track information at each timecode"><!-- FOG:MARKERS:START -->
@@ -60,12 +60,11 @@
 <!-- FOG:MARKERS:END --></div>
         <section id="track-popup" class="track-popup" aria-labelledby="track-info-title" hidden>
           <button id="close-track-popup" class="close-track-popup" type="button" aria-label="Close track information">×</button>
-          <p id="track-info-time" class="eyebrow"></p>
-          <h3 id="track-info-title"></h3>
-          <p id="track-info-credits" class="track-info-credits" hidden></p>
-          <p id="track-info-release" class="track-info-release"></p>
-          <div id="track-info-profiles" class="track-info-profiles"></div>
-          <button id="play-track" class="play-track" type="button"></button>
+          <div class="profile-track-heading"><p id="track-info-time" class="eyebrow"></p><h3 id="track-info-title"></h3></div>
+          <div class="profile-toolbar"><p class="profile-source">GHOST COLLECTIVE <span id="profile-name"></span></p><a id="open-ghost-profile" target="_blank" rel="noopener noreferrer" aria-label="Open Ghost profile in a new tab" title="Open on Ghost Collective">↗</a></div>
+          <div id="profile-choices" class="profile-choices" role="group" aria-label="Choose a producer profile" hidden></div>
+          <iframe id="ghost-profile" class="ghost-profile" title="Ghost Collective producer profile" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <div class="profile-track-footer"><button id="play-track" class="play-track" type="button"></button></div>
         </section>
       </div>
       <p id="player-status" class="player-status" role="status" hidden></p>

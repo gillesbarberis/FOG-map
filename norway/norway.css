@@ -58,17 +58,25 @@
 .track-dot:hover .dot-core,.track-dot:focus-visible .dot-core,.track-dot[data-current] .dot-core{background:var(--gold);border-color:var(--gold)}
 .track-dot[aria-expanded=true] .dot-core{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 3px #060c12,0 0 0 5px #b39461}
 .track-dot:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;border-radius:50%}
-.track-popup{position:relative;width:min(480px,100%);margin-top:12px;padding:22px;border:1px solid #836c47;background:#0b141d;box-shadow:0 12px 35px #0005;text-align:left}
+/* The selected producer's live Ghost profile appears inside the player. */
+.track-popup{position:relative;width:min(900px,100%);margin-top:12px;border:1px solid #836c47;background:#0b141d;box-shadow:0 12px 35px #0005;text-align:left}
 .track-popup::before{content:'';position:absolute;top:-6px;left:calc(var(--pointer-x,24px) - 5px);width:10px;height:10px;transform:rotate(45deg);background:#0b141d;border-left:1px solid #836c47;border-top:1px solid #836c47}
-.close-track-popup{position:absolute;right:10px;top:10px;width:36px;height:36px;color:var(--muted);font:25px Arial,sans-serif;background:transparent;border:0}
+.close-track-popup{position:absolute;right:10px;top:10px;width:36px;height:36px;color:var(--muted);font:25px Arial,sans-serif;background:transparent;border:0;z-index:1}
 .close-track-popup:hover{color:var(--gold)}
-.track-popup h3{font-size:21px;font-weight:400;line-height:1.4;margin:0 28px 12px 0;overflow-wrap:anywhere}
-.track-popup .eyebrow{color:var(--gold);margin-bottom:10px}
-.track-info-credits,.track-info-release{font-size:14px;line-height:1.6;color:var(--muted);margin:8px 0}
-.track-info-release a{text-decoration:underline;text-underline-offset:3px}
-.track-info-profiles{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:12px}
-.track-info-profiles a{color:var(--gold);font-size:14px;line-height:1.6;min-height:36px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
-.play-track{margin-top:12px;border:1px solid #536675;border-radius:22px;min-height:42px;padding:9px 16px;font:12px var(--mono);color:#e4ebf2;background:transparent}
+.profile-track-heading{padding:18px 56px 16px 22px}
+.track-popup h3{font-size:16px;font-weight:400;line-height:1.5;margin:0;overflow-wrap:anywhere;color:#b8c5d0}
+.track-popup .eyebrow{color:var(--gold);font-size:12px;margin-bottom:6px}
+.profile-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 18px 8px 22px;border-top:1px solid #34424d;border-bottom:1px solid #34424d}
+.profile-source{margin:0;color:var(--muted);font:11px/1.6 var(--mono);letter-spacing:.08em}
+.profile-source span{display:block;color:var(--gold);font:15px/1.5 Arial,sans-serif;letter-spacing:0}
+#open-ghost-profile{font-size:24px;color:var(--gold);min-width:36px;height:36px;display:grid;place-items:center}
+.profile-choices{padding:12px 22px;display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid #34424d}
+.profile-choices[hidden]{display:none}
+.profile-choices button{font:13px Arial,sans-serif;border:1px solid #536675;border-radius:20px;min-height:36px;padding:8px 14px;background:transparent;color:var(--muted)}
+.profile-choices button[aria-pressed=true]{color:var(--gold);border-color:var(--gold);background:#c9a76b14}
+.ghost-profile{display:block;width:100%;height:clamp(480px,68vh,740px);border:0;background:#0b141d;color-scheme:dark}
+.profile-track-footer{padding:12px 22px;border-top:1px solid #34424d}
+.play-track{border:1px solid #536675;border-radius:22px;min-height:42px;padding:9px 16px;font:12px var(--mono);color:#e4ebf2;background:transparent}
 .play-track:hover{border-color:var(--gold);color:var(--gold)}
 .play-track:disabled{opacity:.5;cursor:default}
-@media(max-width:600px){.track-popup{padding:18px}.track-popup h3{font-size:18px}.track-info-profiles a{font-size:14px}}
+@media(max-width:600px){.profile-track-heading{padding:16px 50px 14px 16px}.track-popup h3{font-size:14px}.profile-toolbar{padding-left:16px;padding-right:10px}.profile-choices,.profile-track-footer{padding-left:16px;padding-right:16px}.ghost-profile{height:560px;height:68svh;min-height:420px}}

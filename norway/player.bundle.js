@@ -67,8 +67,19 @@ function closeTrackInfo(returnFocus = false) {
   const selected = document.querySelector('.track-dot[aria-expanded="true"]');
   if (selected) selected.setAttribute('aria-expanded', 'false');
   $('track-popup').hidden = true;
+  $('ghost-profile').removeAttribute('src');
   selectedTrack = null;
   if (returnFocus && selected) selected.focus();
+}
+function showGhostProfile(track, index) {
+  const producer = track.producers[index];
+  const name = track.id === 16 ? 'Gilles Barberis' : producer.name;
+  $('ghost-profile').title = `${name} on Ghost Collective`;
+  $('ghost-profile').src = producer.url;
+  $('open-ghost-profile').href = producer.url;
+  $('open-ghost-profile').setAttribute('aria-label', `Open ${name} on Ghost Collective in a new tab`);
+  $('profile-name').textContent = name;
+  $('profile-choices').querySelectorAll('button').forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
 }
 function openTrackInfo(track, button) {
   if (selectedTrack?.id === track.id) { closeTrackInfo(); return; }
@@ -76,19 +87,20 @@ function openTrackInfo(track, button) {
   selectedTrack = track;
   $('track-info-time').textContent = formatTime(track.start);
   $('track-info-title').textContent = `${track.artist} — ${track.title}`;
-  $('track-info-credits').textContent = track.credits || '';
-  $('track-info-credits').hidden = !track.credits;
-  $('track-info-release').replaceChildren();
-  if (track.releaseUrl) $('track-info-release').append(externalLink(track.status, track.releaseUrl));
-  else $('track-info-release').textContent = track.status;
-  $('track-info-profiles').replaceChildren();
-  track.producers.forEach(producer => {
-    const name = track.id === 16 ? 'Gilles Barberis' : producer.name;
-    $('track-info-profiles').append(externalLink(`${name} · Ghost Collective`, producer.url));
+  $('profile-choices').replaceChildren();
+  $('profile-choices').hidden = track.producers.length < 2;
+  track.producers.forEach((producer, index) => {
+    const choice = document.createElement('button');
+    choice.type = 'button';
+    choice.textContent = producer.name;
+    choice.setAttribute('aria-pressed', String(index === 0));
+    choice.addEventListener('click', () => showGhostProfile(track, index));
+    $('profile-choices').append(choice);
   });
   $('play-track').textContent = `Play from ${formatTime(track.start)}`;
   $('play-track').disabled = !sourceUrl;
   $('track-popup').hidden = false;
+  showGhostProfile(track, 0);
   positionPopup(track);
 }
 function bindMarkers() {
