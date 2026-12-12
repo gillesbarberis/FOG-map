@@ -8,6 +8,6 @@ The waveform uses a compact amplitude envelope generated from the source WAV. It
 
 Cue points come from the original Ableton arrangement `fog_ghost.als`, not a linear estimate from screenshot pixels. Quarter-note beat positions are integrated over the tempo automation, including linear tempo ramps. The two consecutive Unity SQ clips are combined into one credit. `timing-notes.json` preserves the tempo points and derivation. Arrangement end is 5189.551 seconds; MP3 duration is 5189.592 seconds, a 41 ms difference. Timecodes display whole minutes and seconds, while seeking retains the fractional positions. The original source session and audio files are unchanged.
 
-`ena b. — ID` is intentionally anonymised, as confirmed by Gilles; it is a different version from the publicly released Before Now. All status and label corrections in the final tracklist are preserved, including Melifera, Thama Series, DE RIO and E2E8.
+`ena b. — ID` is intentionally anonymised, as confirmed by Gilles. The original filename is excluded from the published metadata. All status and label corrections in the final tracklist are preserved, including Melifera, Thama Series, DE RIO and E2E8.
 
 Validation: `node --test tests/norway.test.mjs`; preview with `node scripts/preview-audio.mjs` and open `http://127.0.0.1:8088/norway/`. This server supports byte ranges so long audio seeks work before the entire MP3 has downloaded.
