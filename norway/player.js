@@ -12,6 +12,7 @@ let peaks = [];
 let pendingSeek = null;
 let scrubbing = false;
 let lastActive = '';
+let selectedTrack = null;
 
 function externalLink(name, url, className = '') {
   const link = document.createElement('a');
@@ -22,87 +23,71 @@ function externalLink(name, url, className = '') {
   link.className = className;
   return link;
 }
-function producerNames(track) {
-  const names = document.createElement('div');
-  names.className = 'producer-names';
-  track.producers.forEach((producer, index) => {
-    if (index) {
-      const join = document.createElement('span');
-      join.className = 'join';
-      join.textContent = ' & ';
-      names.append(join);
-    }
-    const link = externalLink(producer.name, producer.url, 'producer-link');
-    link.setAttribute('aria-label', `${producer.name} on Ghost Collective (opens in a new tab)`);
-    if (track.id === 16) link.setAttribute('aria-label', 'Zuma Studio — Gilles Barberis on Ghost Collective (opens in a new tab)');
-    names.append(link);
+function layoutMarkers() {
+  if (!mix) return;
+  const rail = $('track-markers');
+  const width = rail.getBoundingClientRect().width;
+  if (!width) return;
+  const ends = [];
+  rail.querySelectorAll('.track-dot').forEach(button => {
+    const track = mix.tracks.find(track => track.id === Number(button.dataset.trackId));
+    const x = track.start / mix.duration * width;
+    let lane = ends.findIndex(end => x - end >= 32);
+    if (lane < 0) lane = ends.length;
+    ends[lane] = x;
+    button.style.setProperty('--marker-lane', lane);
   });
-  return names;
+  rail.style.height = `${Math.max(1, ends.length) * 32}px`;
+  if (selectedTrack) positionPopup(selectedTrack);
 }
-function cueButton(track) {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.disabled = !sourceUrl;
-  button.className = 'cue';
-  button.textContent = formatTime(track.start);
-  button.setAttribute('aria-label', `Play ${track.artist} — ${track.title} at ${formatTime(track.start)}`);
-  button.addEventListener('click', () => seekTo(track.start, true));
-  return button;
+function positionPopup(track) {
+  const area = $('marker-area');
+  const panel = $('track-popup');
+  const width = area.getBoundingClientRect().width;
+  const panelWidth = panel.getBoundingClientRect().width;
+  const anchor = track.start / mix.duration * width;
+  const left = Math.max(0, Math.min(anchor - panelWidth / 2, width - panelWidth));
+  panel.style.marginLeft = `${left}px`;
+  panel.style.setProperty('--pointer-x', `${Math.max(14, Math.min(anchor - left, panelWidth - 14))}px`);
 }
-function renderTracks() {
-  const list = $('tracklist');
-  const bands = $('timeline-tracks');
-  mix.tracks.forEach(track => {
-    const row = document.createElement('li');
-    row.className = 'track-row';
-    row.id = `track-${track.id}`;
-    row.dataset.trackId = track.id;
-    const number = document.createElement('span');
-    number.className = 'track-number';
-    number.textContent = String(track.id).padStart(2, '0');
-    number.setAttribute('aria-hidden', 'true');
-    const info = document.createElement('div');
-    info.className = 'track-info';
-    info.append(producerNames(track));
-    const title = document.createElement('p');
-    title.className = 'track-title';
-    title.textContent = track.title;
-    info.append(title);
-    if (track.credits) {
-      const credits = document.createElement('p');
-      credits.className = 'track-credits';
-      credits.textContent = track.credits;
-      info.append(credits);
-    }
-    const release = document.createElement('p');
-    release.className = 'track-release';
-    if (track.releaseUrl) release.append(externalLink(track.status, track.releaseUrl));
-    else release.textContent = track.status;
-    row.append(number, cueButton(track), info, release);
-    list.append(row);
-
-    const band = document.createElement('div');
-    band.className = 'timeline-track';
-    band.dataset.trackId = track.id;
-    band.style.setProperty('--lane', track.lane);
-    band.style.setProperty('--left', `${track.start / mix.duration * 100}%`);
-    band.style.setProperty('--width', `${(track.end - track.start) / mix.duration * 100}%`);
-    band.title = `${formatTime(track.start)} · ${track.artist} — ${track.title}`;
-    band.append(cueButton(track), producerNames(track));
-    bands.append(band);
+function closeTrackInfo(returnFocus = false) {
+  const selected = document.querySelector('.track-dot[aria-expanded="true"]');
+  if (selected) selected.setAttribute('aria-expanded', 'false');
+  $('track-popup').hidden = true;
+  selectedTrack = null;
+  if (returnFocus && selected) selected.focus();
+}
+function openTrackInfo(track, button) {
+  if (selectedTrack?.id === track.id) { closeTrackInfo(); return; }
+  document.querySelectorAll('.track-dot').forEach(dot => dot.setAttribute('aria-expanded', String(dot === button)));
+  selectedTrack = track;
+  $('track-info-time').textContent = formatTime(track.start);
+  $('track-info-title').textContent = `${track.artist} — ${track.title}`;
+  $('track-info-credits').textContent = track.credits || '';
+  $('track-info-credits').hidden = !track.credits;
+  $('track-info-release').replaceChildren();
+  if (track.releaseUrl) $('track-info-release').append(externalLink(track.status, track.releaseUrl));
+  else $('track-info-release').textContent = track.status;
+  $('track-info-profiles').replaceChildren();
+  track.producers.forEach(producer => {
+    const name = track.id === 16 ? 'Gilles Barberis' : producer.name;
+    $('track-info-profiles').append(externalLink(`${name} · Ghost Collective`, producer.url));
   });
-  const ticks = [];
-  for (let time = 0; time < mix.duration - 180; time += 600) ticks.push(time);
-  ticks.push(mix.duration);
-  ticks.forEach(time => {
-    const line = document.createElement('div');
-    line.className = 'time-gridline';
-    line.style.left = `${time / mix.duration * 100}%`;
-    const label = document.createElement('span');
-    label.textContent = formatTime(time);
-    line.append(label);
-    $('timeline-grid').append(line);
+  $('play-track').textContent = `Play from ${formatTime(track.start)}`;
+  $('play-track').disabled = !sourceUrl;
+  $('track-popup').hidden = false;
+  positionPopup(track);
+}
+function bindMarkers() {
+  document.querySelectorAll('.track-dot').forEach(button => {
+    const track = mix.tracks.find(track => track.id === Number(button.dataset.trackId));
+    button.addEventListener('click', () => openTrackInfo(track, button));
   });
+  $('close-track-popup').addEventListener('click', () => closeTrackInfo(true));
+  $('play-track').addEventListener('click', () => { if (selectedTrack) seekTo(selectedTrack.start, true); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && selectedTrack) closeTrackInfo(true); });
+  document.addEventListener('click', event => { if (selectedTrack && !$('marker-area').contains(event.target)) closeTrackInfo(); });
+  layoutMarkers();
 }
 function drawWaveform(seconds) {
   if (!mix) return;
@@ -145,8 +130,6 @@ function update(seconds = audio.currentTime) {
   $('clock').append(total);
   seek.value = time;
   seek.setAttribute('aria-valuetext', `${formatTime(time)} of ${formatTime(mix.duration)}`);
-  $('playhead').style.left = `${time / mix.duration * 100}%`;
-  $('playhead-time').textContent = formatTime(time);
   const active = activeTracks(mix.tracks, time);
   const key = active.map(track => track.id).join(',');
   if (lastActive !== key) {
@@ -154,7 +137,7 @@ function update(seconds = audio.currentTime) {
     document.querySelectorAll('[data-track-id]').forEach(element => {
       element.toggleAttribute('data-current', active.some(track => track.id === Number(element.dataset.trackId)));
     });
-    const current = active.at(-1) || mix.tracks.findLast(track => track.start <= time) || mix.tracks[0];
+    const current = active[active.length - 1] || mix.tracks.slice().reverse().find(track => track.start <= time) || mix.tracks[0];
     $('now-playing').replaceChildren(document.createTextNode(current.artist));
     const title = document.createElement('span');
     title.textContent = ` — ${current.title}`;
@@ -210,13 +193,13 @@ seek.addEventListener('input', () => { scrubbing = true; update(Number(seek.valu
 seek.addEventListener('change', () => { scrubbing = false; seekTo(Number(seek.value), true); });
 $('volume').addEventListener('input', event => { audio.volume = Number(event.target.value); });
 audio.addEventListener('volumechange', () => { $('volume').value = audio.volume; });
-new ResizeObserver(() => drawWaveform(Number(seek.value))).observe(canvas);
+function resizePlayer() { drawWaveform(Number(seek.value)); layoutMarkers(); }
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(resizePlayer).observe(canvas);
+else window.addEventListener('resize', resizePlayer);
 
 async function initialize() {
   try {
-    const response = await fetch('./mix.json', { cache: 'no-store' });
-    if (!response.ok) throw new Error('Mix metadata unavailable');
-    mix = await response.json();
+    mix = JSON.parse($('mix-data').textContent);
     sourceUrl = mix.audioUrl || (['127.0.0.1', 'localhost'].includes(location.hostname) ? './audio/fog_norway.mp3' : null);
     if (sourceUrl) audio.src = sourceUrl;
     else audio.removeAttribute('src');
@@ -224,22 +207,25 @@ async function initialize() {
     audio.hidden = true;
     seek.max = mix.duration;
     seek.step = '1';
-    renderTracks();
+    bindMarkers();
     $('custom-player').hidden = false;
     play.disabled = !sourceUrl;
     seek.disabled = !sourceUrl;
     update(0);
     if (!sourceUrl) {
       $('play-state').textContent = 'AUDIO COMING SOON';
-      status.textContent = 'The full mix will be available here soon. Explore the producers below.';
+      status.textContent = 'The full mix will be available here soon. Click a dot to explore the producers.';
       status.hidden = false;
     }
+  } catch (error) {
+    audio.hidden = false; audio.controls = true; $('custom-player').hidden = true;
+    console.warn('Using the native audio player.', error);
+    return;
+  }
+  try {
     const waveResponse = await fetch('./waveform.json');
     if (waveResponse.ok) peaks = (await waveResponse.json()).peaks;
     drawWaveform(Number(seek.value));
-  } catch (error) {
-    if (!mix) { audio.hidden = false; audio.controls = true; showError('The interactive tracklist could not load. Reload the page to try again.'); }
-    else console.warn('Waveform unavailable; playback and timeline remain available.');
-  }
+  } catch (error) { console.warn('Waveform unavailable; playback and track markers remain available.', error); }
 }
 initialize();

@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#020406">
-  <meta name="description" content="FOG Norway × Ghost Collective. A continuous mix, sixteen tracks and a timeline connecting the music to its producers.">
+  <meta name="description" content="FOG Norway × Ghost Collective. A continuous mix with clickable track markers and Ghost Collective producer profiles.">
   <title>FOG Norway × Ghost Collective</title>
   <link rel="stylesheet" href="../style.css?v=20261104">
-  <link rel="stylesheet" href="norway.css?v=2">
-  <script src="player.js?v=2" type="module"></script>
+  <link rel="stylesheet" href="norway.css?v=4">
+  <script src="player.bundle.js?v=4" defer></script>
 </head>
 <body class="norway">
   <a class="skip-link" href="#listening">Skip to player</a>
@@ -37,22 +37,43 @@
           <label class="volume-label" for="volume">Volume<input id="volume" type="range" min="0" max="1" step="0.01" value="1"></label>
         </div>
         <div class="waveform-wrap"><canvas id="waveform" aria-hidden="true"></canvas><input id="seek" class="waveform-seek" type="range" min="0" max="5189.592" step="0.1" value="0" aria-label="Seek in the mix" aria-valuetext="00:00 of 86:29" disabled></div>
-        <div class="waveform-caption"><span>00:00</span><p>Select a point in the waveform to listen</p><span>86:29</span></div>
+        <div class="waveform-caption"><span>00:00</span><p>Click a dot for track details</p><span>86:29</span></div>
+      </div>
+      <div id="marker-area" class="marker-area">
+        <div id="track-markers" class="track-markers" role="group" aria-label="Track information at each timecode"><!-- FOG:MARKERS:START -->
+<button type="button" class="track-dot" data-track-id="1" style="--position:0%" aria-label="00:00 · Laura MRLS — Nebel: track information" aria-expanded="false" aria-controls="track-popup" title="00:00 · Laura MRLS — Nebel"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="2" style="--position:7.515041644892316%" aria-label="06:30 · Gilles Barberis — Mèniére n.5: track information" aria-expanded="false" aria-controls="track-popup" title="06:30 · Gilles Barberis — Mèniére n.5"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="3" style="--position:12.573242752031375%" aria-label="10:52 · Arsène Martinet — Dévoile: track information" aria-expanded="false" aria-controls="track-popup" title="10:52 · Arsène Martinet — Dévoile"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="4" style="--position:18.200526765880635%" aria-label="15:44 · Sebastian Russell — Sabotage: track information" aria-expanded="false" aria-controls="track-popup" title="15:44 · Sebastian Russell — Sabotage"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="5" style="--position:24.746319749221136%" aria-label="21:24 · Solarythm — Rin: track information" aria-expanded="false" aria-controls="track-popup" title="21:24 · Solarythm — Rin"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="6" style="--position:31.41335663767017%" aria-label="27:10 · TOMO — Rotor Garden: track information" aria-expanded="false" aria-controls="track-popup" title="27:10 · TOMO — Rotor Garden"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="7" style="--position:38.44232935845439%" aria-label="33:15 · Adhémar — The Sunken Seed: track information" aria-expanded="false" aria-controls="track-popup" title="33:15 · Adhémar — The Sunken Seed"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="8" style="--position:45.00062636908644%" aria-label="38:55 · Rogi &amp; Gilles Barberis — 40.R+G.91: track information" aria-expanded="false" aria-controls="track-popup" title="38:55 · Rogi &amp; Gilles Barberis — 40.R+G.91"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="9" style="--position:51.979813037325485%" aria-label="44:57 · ena b. — ID: track information" aria-expanded="false" aria-controls="track-popup" title="44:57 · ena b. — ID"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="10" style="--position:59.33987793260048%" aria-label="51:19 · Hidolas — Stone 9: track information" aria-expanded="false" aria-controls="track-popup" title="51:19 · Hidolas — Stone 9"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="11" style="--position:65.2807629385894%" aria-label="56:27 · Donija — OCHRE: track information" aria-expanded="false" aria-controls="track-popup" title="56:27 · Donija — OCHRE"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="12" style="--position:69.3702629416725%" aria-label="60:00 · Vera Logdanidi — Keep Bleeding (Marco Shuttle Remix): track information" aria-expanded="false" aria-controls="track-popup" title="60:00 · Vera Logdanidi — Keep Bleeding (Marco Shuttle Remix)"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="13" style="--position:74.88578657050496%" aria-label="64:46 · Kalumet — Dark Light II: track information" aria-expanded="false" aria-controls="track-popup" title="64:46 · Kalumet — Dark Light II"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="14" style="--position:79.05458693091866%" aria-label="68:22 · Sebastian Russell — Rupture: track information" aria-expanded="false" aria-controls="track-popup" title="68:22 · Sebastian Russell — Rupture"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="15" style="--position:86.37037543606513%" aria-label="74:42 · Abo Abo — Eon: track information" aria-expanded="false" aria-controls="track-popup" title="74:42 · Abo Abo — Eon"><span class="dot-core" aria-hidden="true"></span></button>
+<button type="button" class="track-dot" data-track-id="16" style="--position:91.13100721598154%" aria-label="78:49 · Zuma Studio — Unity SQ: track information" aria-expanded="false" aria-controls="track-popup" title="78:49 · Zuma Studio — Unity SQ"><span class="dot-core" aria-hidden="true"></span></button>
+<!-- FOG:MARKERS:END --></div>
+        <section id="track-popup" class="track-popup" aria-labelledby="track-info-title" hidden>
+          <button id="close-track-popup" class="close-track-popup" type="button" aria-label="Close track information">×</button>
+          <p id="track-info-time" class="eyebrow"></p>
+          <h3 id="track-info-title"></h3>
+          <p id="track-info-credits" class="track-info-credits" hidden></p>
+          <p id="track-info-release" class="track-info-release"></p>
+          <div id="track-info-profiles" class="track-info-profiles"></div>
+          <button id="play-track" class="play-track" type="button"></button>
+        </section>
       </div>
       <p id="player-status" class="player-status" role="status" hidden></p>
     </section>
-    <section class="timeline-section" aria-labelledby="timeline-title">
-      <div class="section-heading"><h2 id="timeline-title">People on the timeline</h2><p>Timecodes play the mix. Names open Ghost profiles.</p></div>
-      <div id="timeline-scroll" class="timeline-scroll" role="region" aria-label="Track timeline, scroll horizontally on smaller screens" tabindex="0"><div id="timeline" class="timeline"><div id="timeline-grid" class="timeline-grid" aria-hidden="true"></div><div id="timeline-tracks"></div><div id="playhead" class="playhead" aria-hidden="true"><span id="playhead-time">00:00</span></div></div></div>
-      <p class="timeline-note">The overlaps follow the mix. Scroll sideways to explore the full timeline on smaller screens.</p>
-    </section>
-    <section class="tracklist-section" aria-labelledby="tracklist-title">
-      <div class="section-heading"><h2 id="tracklist-title">The tracklist</h2><p>Unreleased, forthcoming &amp; recent releases</p></div>
-      <ol id="tracklist" class="tracklist"></ol>
-      <noscript><p>Enable JavaScript to view the interactive timeline and tracklist. The audio player remains available.</p></noscript>
-    </section>
-    <div class="episode-end"><p>A connection starts with listening.</p><a href="https://ghost-collective.com/" target="_blank" rel="noopener noreferrer">Explore Ghost Collective</a><a href="../">Back to FOG Atlas</a></div>
   </main>
   <footer><span>FOG — EFFE OR GILLES</span><span>NORWAY × GHOST COLLECTIVE</span><a href="../#research">ABOUT FOG</a></footer>
+<!-- FOG:DATA:START -->
+<script id="mix-data" type="application/json">{"title":"FOG Norway × Ghost Collective","duration":5189.592,"audioUrl":"https://github.com/gillesbarberis/FOG-map/releases/download/fog-norway-audio/fog_norway.mp3","audioBytes":207583680,"tracks":[{"id":1,"artist":"Laura MRLS","title":"Nebel","status":"Unreleased","releaseUrl":null,"producers":[{"name":"Laura MRLS","url":"https://ghost-collective.com/laura-mrls"}],"credits":"","start":0,"end":428,"lane":0},{"id":2,"artist":"Gilles Barberis","title":"Mèniére n.5","status":"Unreleased","releaseUrl":null,"producers":[{"name":"Gilles Barberis","url":"https://ghost-collective.com/gilles-barberis"}],"credits":"","start":390,"end":809.669354,"lane":1},{"id":3,"artist":"Arsène Martinet","title":"Dévoile","status":"Unreleased","releaseUrl":null,"producers":[{"name":"Arsène Martinet","url":"https://ghost-collective.com/arsene-martinet"}],"credits":"","start":652.5,"end":1099.759728,"lane":2},{"id":4,"artist":"Sebastian Russell","title":"Sabotage","status":"Unreleased","releaseUrl":null,"producers":[{"name":"Sebastian Russell","url":"https://ghost-collective.com/sebastian-russell"}],"credits":"","start":944.533081,"end":1385.368885,"lane":0},{"id":5,"artist":"Solarythm","title":"Rin","status":"Forthcoming on Melifera","releaseUrl":null,"producers":[{"name":"Solarythm","url":"https://ghost-collective.com/solarythm"}],"credits":"","start":1284.23303,"end":1713.091568,"lane":1},{"id":6,"artist":"TOMO","title":"Rotor Garden","status":"Oslated · OSL044 · 19 October 2026","releaseUrl":"https://oslated.bandcamp.com/track/rotor-garden","producers":[{"name":"TOMO","url":"https://ghost-collective.com/tomo"}],"credits":"","start":1630.225043,"end":2047.412947,"lane":2},{"id":7,"artist":"Adhémar","title":"The Sunken Seed","status":"Northallsen Records · CONTINUANCE · 10 November 2026","releaseUrl":"https://northallsenrecords.bandcamp.com/track/adh-mar-the-sunken-seed","producers":[{"name":"Adhémar","url":"https://ghost-collective.com/adhemar"}],"credits":"","start":1995.000049,"end":2392.839264,"lane":0},{"id":8,"artist":"Rogi & Gilles Barberis","title":"40.R+G.91","status":"Unreleased","releaseUrl":null,"producers":[{"name":"Rogi","url":"https://ghost-collective.com/rogi"},{"name":"Gilles Barberis","url":"https://ghost-collective.com/gilles-barberis"}],"credits":"","start":2335.348906,"end":2735.171574,"lane":1},{"id":9,"artist":"ena b.","title":"ID","status":"Unreleased","releaseUrl":null,"producers":[{"name":"ena b.","url":"https://ghost-collective.com/ena-b"}],"credits":"","start":2697.540219,"end":3144.112945,"lane":2},{"id":10,"artist":"Hidolas","title":"Stone 9","status":"Forthcoming on Thama Series","releaseUrl":null,"producers":[{"name":"Hidolas","url":"https://ghost-collective.com/hidolas"}],"credits":"","start":3079.497558,"end":3438.343712,"lane":0},{"id":11,"artist":"Donija","title":"OCHRE","status":"Unreleased","releaseUrl":null,"producers":[{"name":"Donija","url":"https://ghost-collective.com/donija"}],"credits":"","start":3387.805251,"end":3661.036022,"lane":1},{"id":12,"artist":"Vera Logdanidi","title":"Keep Bleeding (Marco Shuttle Remix)","status":"Rhythm Büro · RB014 · 30 November 2026","releaseUrl":"https://rhythmburo.bandcamp.com/album/rb014-vera-logdanidi-to-all-that-we-lose-and-all-we-fight-for-remixes-ep","producers":[{"name":"Vera Logdanidi","url":"https://ghost-collective.com/vera-logdanidi"}],"credits":"","start":3600.033616,"end":3959.555816,"lane":2},{"id":13,"artist":"Kalumet","title":"Dark Light II","status":"Self-released · Dark Light (Variations 01) · 4 December 2026","releaseUrl":"https://kalumet.bandcamp.com/album/dark-light-variations-01","producers":[{"name":"Kalumet","url":"https://ghost-collective.com/kalumet"}],"credits":"","start":3886.266789,"end":4248.373468,"lane":0},{"id":14,"artist":"Sebastian Russell","title":"Rupture","status":"Unreleased","releaseUrl":null,"producers":[{"name":"Sebastian Russell","url":"https://ghost-collective.com/sebastian-russell"}],"credits":"","start":4102.610519,"end":4623.324335,"lane":1},{"id":15,"artist":"Abo Abo","title":"Eon","status":"Forthcoming on DE RIO","releaseUrl":null,"producers":[{"name":"Abo Abo","url":"https://ghost-collective.com/abo-abo"}],"credits":"","start":4482.270094,"end":4773.811431,"lane":2},{"id":16,"artist":"Zuma Studio","title":"Unity SQ","status":"Forthcoming on E2E8","releaseUrl":null,"producers":[{"name":"Zuma Studio","url":"https://ghost-collective.com/gilles-barberis"}],"credits":"Gilles Barberis & Lizard","start":4729.32746,"end":5189.550954,"lane":0}],"audioSha256":"d1ad857a5f14af39c11afabbaeb2b441e883a4f72304941535686532fb496e39"}</script>
+<!-- FOG:DATA:END -->
 </body>
 </html>
