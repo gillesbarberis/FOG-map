@@ -5,10 +5,11 @@ const audio = $('audio');
 const play = $('play');
 const seek = $('seek');
 const status = $('player-status');
-const canvas = $('waveform');
+const waveform = $('waveform');
+const waveformProgress = $('waveform-progress');
+const waveformPlayhead = $('waveform-playhead');
 let mix;
 let sourceUrl = null;
-let peaks = [];
 let pendingSeek = null;
 let bufferingTimer = null;
 let scrubbing = false;
@@ -103,37 +104,11 @@ function bindMarkers() {
   document.addEventListener('click', event => { if (selectedTrack && !$('marker-area').contains(event.target)) closeTrackInfo(); });
   layoutMarkers();
 }
-function drawWaveform(seconds) {
-  if (!mix) return;
-  const rect = canvas.getBoundingClientRect();
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  const width = Math.round(rect.width * dpr);
-  const height = Math.round(rect.height * dpr);
-  if (canvas.width !== width || canvas.height !== height) {
-    canvas.width = width;
-    canvas.height = height;
-  }
-  const context = canvas.getContext('2d');
-  if (!context || !width) return;
-  context.clearRect(0, 0, width, height);
-  const progress = seconds / mix.duration;
-  const columns = Math.max(1, Math.floor(rect.width / 3));
-  if (peaks.length) {
-    for (let i = 0; i < columns; i++) {
-      const from = Math.floor(i / columns * peaks.length);
-      const to = Math.max(from + 1, Math.floor((i + 1) / columns * peaks.length));
-      let level = 0;
-      for (let j = from; j < to; j++) level = Math.max(level, peaks[j]);
-      const bar = Math.max(2 * dpr, level * height * .88);
-      context.fillStyle = i / columns <= progress ? '#e2bd7c' : '#68859b';
-      context.fillRect(i / columns * width, (height - bar) / 2, Math.max(dpr, width / columns - dpr), bar);
-    }
-  } else {
-    context.fillStyle = '#344b5c';
-    context.fillRect(0, height / 2, width, dpr);
-  }
-  context.fillStyle = '#ffd17e';
-  context.fillRect(Math.min(width - dpr, progress * width), 0, dpr, height);
+function updateWaveform(time) {
+  const position = time / mix.duration * waveform.viewBox.baseVal.width;
+  waveformProgress.setAttribute('width', position);
+  waveformPlayhead.setAttribute('x1', position);
+  waveformPlayhead.setAttribute('x2', position);
 }
 function update(seconds = audio.currentTime) {
   if (!mix) return;
@@ -157,7 +132,7 @@ function update(seconds = audio.currentTime) {
     title.textContent = ` — ${current.title}`;
     $('now-playing').append(title);
   }
-  drawWaveform(time);
+  updateWaveform(time);
 }
 function stopBufferingTimer() {
   clearTimeout(bufferingTimer);
@@ -169,10 +144,10 @@ function showPlaybackNotice(message) {
     const retry = document.createElement('button');
     retry.type = 'button';
     retry.className = 'play-track';
-    retry.textContent = audio.currentSrc === new URL(sourceUrl, document.baseURI).href ? 'Retry MP3' : 'Play original MP3';
+    retry.textContent = 'Retry MP3';
     retry.addEventListener('click', () => {
       pendingSeek = pendingSeek ?? audio.currentTime;
-      audio.src = sourceUrl;
+      audio.load();
       playAudio();
     });
     status.append(' ', retry);
@@ -260,11 +235,10 @@ seek.addEventListener('input', () => { scrubbing = true; update(Number(seek.valu
 seek.addEventListener('change', () => { scrubbing = false; seekTo(Number(seek.value), true); });
 $('volume').addEventListener('input', event => { audio.volume = Number(event.target.value); });
 audio.addEventListener('volumechange', () => { $('volume').value = audio.volume; });
-function resizePlayer() { drawWaveform(Number(seek.value)); layoutMarkers(); }
-if (typeof ResizeObserver !== 'undefined') new ResizeObserver(resizePlayer).observe(canvas);
-else window.addEventListener('resize', resizePlayer);
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(layoutMarkers).observe(waveform);
+else window.addEventListener('resize', layoutMarkers);
 
-async function initialize() {
+function initialize() {
   try {
     mix = JSON.parse($('mix-data').textContent);
     sourceUrl = mix.audioUrl || (['127.0.0.1', 'localhost'].includes(location.hostname) ? './audio/fog_norway.mp3' : null);
@@ -278,7 +252,7 @@ async function initialize() {
     seek.disabled = !sourceUrl;
     update(0);
     if (!sourceUrl) {
-      audio.replaceChildren();
+      audio.removeAttribute('src');
       audio.load();
       $('play-state').textContent = 'AUDIO COMING SOON';
       status.textContent = 'The full mix will be available here soon. Click a dot to explore the producers.';
@@ -287,12 +261,6 @@ async function initialize() {
   } catch (error) {
     audio.hidden = false; audio.controls = true; $('custom-player').hidden = true;
     console.warn('Using the native audio player.', error);
-    return;
   }
-  try {
-    const waveResponse = await fetch('./waveform.json');
-    if (waveResponse.ok) peaks = (await waveResponse.json()).peaks;
-    drawWaveform(Number(seek.value));
-  } catch (error) { console.warn('Waveform unavailable; playback and track markers remain available.', error); }
 }
 initialize();

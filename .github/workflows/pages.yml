@@ -34,15 +34,6 @@ jobs:
           mkdir -p _site/norway/audio
           curl --fail --location --retry 3 --output _site/norway/audio/fog_norway.mp3 https://github.com/gillesbarberis/FOG-map/releases/download/fog-norway-audio/fog_norway.mp3
           echo 'd1ad857a5f14af39c11afabbaeb2b441e883a4f72304941535686532fb496e39  _site/norway/audio/fog_norway.mp3' | sha256sum --check
-      - name: Encode AAC for web playback
-        run: |
-          if ! command -v ffmpeg >/dev/null; then
-            sudo apt-get update
-            sudo apt-get install -y --no-install-recommends ffmpeg
-          fi
-          ffmpeg -hide_banner -loglevel error -nostdin -i _site/norway/audio/fog_norway.mp3 \
-            -map 0:a:0 -map_metadata -1 -c:a aac -b:a 192k -movflags +faststart \
-            _site/norway/audio/fog_norway.m4a
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload site including audio

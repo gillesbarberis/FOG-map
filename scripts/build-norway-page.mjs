@@ -2,13 +2,39 @@ import fs from 'node:fs';
 import { formatTime } from '../norway/model.mjs';
 const root = new URL('../', import.meta.url);
 const mix = JSON.parse(fs.readFileSync(new URL('norway/mix.json', root), 'utf8'));
+const { peaks } = JSON.parse(fs.readFileSync(new URL('norway/waveform.json', root), 'utf8'));
+const waveformWidth = 1200;
+
+function waveformPath(columns) {
+  const columnWidth = waveformWidth / columns;
+  return Array.from({ length: columns }, (_, index) => {
+    const from = Math.floor(index * peaks.length / columns);
+    const to = Math.floor((index + 1) * peaks.length / columns);
+    const height = Math.round(Math.max(2, 88 * Math.max(...peaks.slice(from, to))));
+    const x = index * columnWidth;
+    return `M${x} ${(100 - height) / 2}h${Math.round(columnWidth * 0.67)}v${height}H${x}z`;
+  }).join('');
+}
+
+const waveform = `<svg id="waveform" viewBox="0 0 ${waveformWidth} 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="waveform-bars">
+      <path class="waveform-wide" d="${waveformPath(400)}"/>
+      <path class="waveform-compact" d="${waveformPath(120)}"/>
+    </g>
+    <clipPath id="waveform-played"><rect id="waveform-progress" width="0" height="100"/></clipPath>
+  </defs>
+  <use href="#waveform-bars" fill="#68859b"/>
+  <use href="#waveform-bars" fill="#e2bd7c" clip-path="url(#waveform-played)"/>
+  <line id="waveform-playhead" x1="0" x2="0" y1="0" y2="100" stroke="#ffd17e" vector-effect="non-scaling-stroke"/>
+</svg>`;
 const esc = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const markers = mix.tracks.map(track => {
   const title = `${formatTime(track.start)} · ${track.artist} — ${track.title}`;
   return `<button type="button" class="track-dot" data-track-id="${track.id}" style="--position:${track.start/mix.duration*100}%" aria-label="${esc(title)}: track information" aria-expanded="false" aria-controls="track-popup" title="${esc(title)}"><span class="dot-core" aria-hidden="true"></span></button>`;
 }).join('\n');
 let html = fs.readFileSync(new URL('norway/index.html', root), 'utf8');
-for (const [name, content] of Object.entries({MARKERS:markers, DATA:`<script id="mix-data" type="application/json">${JSON.stringify(mix).replaceAll('<','\\u003c')}</script>`})) {
+for (const [name, content] of Object.entries({WAVEFORM:waveform, MARKERS:markers, DATA:`<script id="mix-data" type="application/json">${JSON.stringify(mix).replaceAll('<','\\u003c')}</script>`})) {
   const marker = new RegExp(`<!-- FOG:${name}:START -->[\\s\\S]*?<!-- FOG:${name}:END -->`);
   if (!marker.test(html)) throw new Error(`Missing ${name} markup marker`);
   html = html.replace(marker, `<!-- FOG:${name}:START -->\n${content}\n<!-- FOG:${name}:END -->`);

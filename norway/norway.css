@@ -38,6 +38,8 @@
 .norway input[type=range]{accent-color:var(--gold);padding:0;margin:0;border:0}
 .waveform-wrap{height:126px;position:relative;margin:28px 0 0}
 #waveform{display:block;width:100%;height:100%}
+.waveform-compact{display:none}
+@media(max-width:600px){.waveform-wide{display:none}.waveform-compact{display:inline}}
 .norway .waveform-seek{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:crosshair}
 .waveform-wrap:focus-within{outline:2px solid var(--gold);outline-offset:6px}
 .waveform-caption{display:flex;align-items:center;justify-content:space-between;gap:14px;font:12px var(--mono);color:var(--muted);margin-top:12px}
