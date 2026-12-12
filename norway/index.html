@@ -8,7 +8,7 @@
   <title>FOG Norway × Ghost Collective</title>
   <link rel="stylesheet" href="../style.css?v=20261104">
   <link rel="stylesheet" href="norway.css?v=6">
-  <script src="player.bundle.js?v=7" defer></script>
+  <script src="player.bundle.js?v=8" defer></script>
 </head>
 <body class="norway">
   <a class="skip-link" href="#listening">Skip to player</a>
@@ -28,7 +28,10 @@
     </section>
     <section id="listening" class="listening" aria-labelledby="player-heading">
       <div class="section-heading"><h2 id="player-heading">The mix</h2><p>FOG — Effe or Gilles <span>·</span> 86:29 <span>·</span> 16 tracks</p></div>
-      <audio id="audio" controls preload="metadata" aria-label="FOG Norway continuous mix" src="./audio/fog_norway.mp3"></audio>
+      <audio id="audio" controls preload="metadata" aria-label="FOG Norway continuous mix">
+        <source src="./audio/fog_norway.m4a" type="audio/mp4; codecs=mp4a.40.2">
+        <source src="./audio/fog_norway.mp3" type="audio/mpeg">
+      </audio>
       <div id="custom-player" hidden>
         <div class="transport">
           <button id="play" class="play-button" aria-label="Play mix" aria-pressed="false" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7z"/></svg></button>

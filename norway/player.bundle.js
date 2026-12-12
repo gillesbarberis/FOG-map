@@ -23,6 +23,7 @@ let mix;
 let sourceUrl = null;
 let peaks = [];
 let pendingSeek = null;
+let bufferingTimer = null;
 let scrubbing = false;
 let lastActive = '';
 let selectedTrack = null;
@@ -171,10 +172,35 @@ function update(seconds = audio.currentTime) {
   }
   drawWaveform(time);
 }
-function showError(message) {
-  status.replaceChildren(document.createTextNode(`${message} `));
-  if (sourceUrl) status.append(externalLink('Open the MP3', sourceUrl));
+function stopBufferingTimer() {
+  clearTimeout(bufferingTimer);
+  bufferingTimer = null;
+}
+function showPlaybackNotice(message) {
+  status.replaceChildren(document.createTextNode(message));
+  if (sourceUrl) {
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.className = 'play-track';
+    retry.textContent = audio.currentSrc === new URL(sourceUrl, document.baseURI).href ? 'Retry MP3' : 'Play original MP3';
+    retry.addEventListener('click', () => {
+      pendingSeek = pendingSeek ?? audio.currentTime;
+      audio.src = sourceUrl;
+      playAudio();
+    });
+    status.append(' ', retry);
+    if (mix.audioDownloadUrl) status.append(' ', externalLink('Download MP3', mix.audioDownloadUrl));
+  }
   status.hidden = false;
+}
+function watchBuffering() {
+  if (bufferingTimer !== null) return;
+  bufferingTimer = setTimeout(() => {
+    bufferingTimer = null;
+    if (!audio.paused && (audio.seeking || audio.readyState < 3)) {
+      showPlaybackNotice('Audio is taking longer than expected.');
+    }
+  }, 10000);
 }
 function playAudio() {
   status.hidden = true;
@@ -182,10 +208,13 @@ function playAudio() {
     pendingSeek = pendingSeek ?? audio.currentTime;
     audio.load();
   }
+  watchBuffering();
   audio.play().catch(error => {
     if (error.name === 'AbortError') return;
-    if (error.name === 'NotAllowedError') showError('Press play to start listening.');
-    else showError('The audio could not load. Press play to retry.');
+    stopBufferingTimer();
+    updateTransport();
+    const message = error.name === 'NotAllowedError' ? 'Press play to start listening.' : 'The audio could not load.';
+    showPlaybackNotice(message);
   });
 }
 function seekTo(seconds, shouldPlay = false) {
@@ -194,19 +223,23 @@ function seekTo(seconds, shouldPlay = false) {
   if (audio.readyState >= 1) {
     audio.currentTime = time;
     pendingSeek = null;
-  } else audio.load();
+  }
   update(time);
   if (shouldPlay) playAudio();
 }
 function updateTransport() {
-  const playing = !audio.paused && !audio.ended;
+  const playing = !audio.error && !audio.paused && !audio.ended;
   play.setAttribute('aria-pressed', String(playing));
   play.setAttribute('aria-label', playing ? 'Pause mix' : 'Play mix');
   $('play-icon').setAttribute('d', playing ? 'M6 5h4v14H6zm8 0h4v14h-4z' : 'M8 5v14l11-7z');
-  $('play-state').textContent = audio.ended ? 'END OF MIX' : playing ? (audio.readyState >= 3 ? 'NOW LISTENING' : 'LOADING AUDIO') : audio.currentTime > 0 ? 'PAUSED' : 'READY TO LISTEN';
+  const playState = $('play-state');
+  if (audio.error) playState.textContent = 'AUDIO UNAVAILABLE';
+  else if (audio.ended) playState.textContent = 'END OF MIX';
+  else if (playing) playState.textContent = audio.readyState >= 3 ? 'NOW LISTENING' : 'LOADING AUDIO';
+  else playState.textContent = audio.currentTime > 0 ? 'PAUSED' : 'READY TO LISTEN';
 }
 play.addEventListener('click', () => {
-  if (!audio.paused) audio.pause();
+  if (!audio.paused && !audio.error) audio.pause();
   else { if (audio.ended) seekTo(0); playAudio(); }
 });
 audio.addEventListener('loadedmetadata', () => {
@@ -215,14 +248,27 @@ audio.addEventListener('loadedmetadata', () => {
 });
 audio.addEventListener('timeupdate', () => { if (!scrubbing) update(); });
 audio.addEventListener('seeking', () => { if (!scrubbing) update(); });
-['play', 'pause', 'ended'].forEach(event => audio.addEventListener(event, updateTransport));
-audio.addEventListener('error', () => {
+audio.addEventListener('play', updateTransport);
+['pause', 'ended'].forEach(event => audio.addEventListener(event, () => {
+  if (audio.paused || audio.ended) stopBufferingTimer();
   updateTransport();
-  $('play-state').textContent = 'AUDIO UNAVAILABLE';
-  showError('The audio could not load. Press play to retry.');
+}));
+audio.addEventListener('error', () => {
+  stopBufferingTimer();
+  updateTransport();
+  showPlaybackNotice('The audio could not load.');
 });
-audio.addEventListener('waiting', () => { $('play-state').textContent = 'BUFFERING'; });
-audio.addEventListener('playing', updateTransport);
+audio.addEventListener('waiting', () => {
+  if (!audio.paused && !audio.error) {
+    $('play-state').textContent = 'BUFFERING';
+    watchBuffering();
+  }
+});
+audio.addEventListener('playing', () => {
+  stopBufferingTimer();
+  status.hidden = true;
+  updateTransport();
+});
 seek.addEventListener('input', () => { scrubbing = true; update(Number(seek.value)); });
 seek.addEventListener('change', () => { scrubbing = false; seekTo(Number(seek.value), true); });
 $('volume').addEventListener('input', event => { audio.volume = Number(event.target.value); });
@@ -235,8 +281,6 @@ async function initialize() {
   try {
     mix = JSON.parse($('mix-data').textContent);
     sourceUrl = mix.audioUrl || (['127.0.0.1', 'localhost'].includes(location.hostname) ? './audio/fog_norway.mp3' : null);
-    if (sourceUrl) audio.src = sourceUrl;
-    else audio.removeAttribute('src');
     audio.removeAttribute('controls');
     audio.hidden = true;
     seek.max = mix.duration;
@@ -247,6 +291,8 @@ async function initialize() {
     seek.disabled = !sourceUrl;
     update(0);
     if (!sourceUrl) {
+      audio.replaceChildren();
+      audio.load();
       $('play-state').textContent = 'AUDIO COMING SOON';
       status.textContent = 'The full mix will be available here soon. Click a dot to explore the producers.';
       status.hidden = false;
