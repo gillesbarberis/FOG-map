@@ -1,8 +1,8 @@
-.norway{font-size:16px;background:radial-gradient(ellipse at 82% 10%,#10213155,transparent 36%),var(--bg)}
+.norway{--accent-text:#bfc1c4;font-size:16px;background:radial-gradient(ellipse at 82% 10%,#10213155,transparent 36%),var(--bg)}
 .norway .site-header{border-bottom:1px solid #29343e88;gap:32px}
 .site-header nav{margin-left:auto;display:flex;gap:28px;font:14px var(--mono)}
 .site-header nav a{padding:14px 0;color:var(--muted)}
-.site-header nav a:hover,.site-header nav a[aria-current]{color:var(--gold)}
+.site-header nav a:hover,.site-header nav a[aria-current]{color:var(--accent-text)}
 .site-header nav a[aria-current]{border-bottom:1px solid var(--gold)}
 .skip-link{position:absolute;left:20px;top:-80px;background:var(--gold);color:var(--bg);padding:12px;z-index:20}
 .skip-link:focus{top:12px}
@@ -10,7 +10,7 @@
 .episode-intro{display:flex;align-items:center;justify-content:space-between;gap:36px;padding:68px 0 52px}
 .norway .eyebrow{font:13px/1.5 var(--mono);letter-spacing:.13em;color:var(--muted);margin:0 0 14px}
 .episode-intro h1{font-size:clamp(64px,9vw,112px);font-weight:300;letter-spacing:-.055em;line-height:.96;margin:0}
-.episode-intro h1 span{display:block;color:var(--gold);font-size:clamp(26px,3.8vw,48px);letter-spacing:-.03em;line-height:1.3;margin-top:12px}
+.episode-intro h1 span{display:block;color:var(--accent-text);font-size:clamp(26px,3.8vw,48px);letter-spacing:-.03em;line-height:1.3;margin-top:12px}
 .episode-description{color:#aab9c9;line-height:1.7;margin:24px 0 0;max-width:620px}
 .episode-orbit{position:relative;width:250px;height:250px;flex-shrink:0;display:grid;place-items:center}
 .orbit-globe{width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 30% 28%,transparent 10%,#02040688 62%,#020406 85%),url('../assets/earth-night.jpg') 53% 35%/auto 220px;box-shadow:inset 4px 1px 24px #859fc222,0 0 36px #408bc022;border:1px solid #809cbd55}
@@ -32,7 +32,7 @@
 .playing-copy .eyebrow{font-size:12px;margin:0 0 8px}
 #now-playing{margin:0;font-size:18px;line-height:1.5;overflow-wrap:anywhere}
 #now-playing span{color:var(--muted)}
-.clock{font:14px var(--mono);white-space:nowrap;color:var(--gold)}
+.clock{font:14px var(--mono);white-space:nowrap;color:var(--accent-text)}
 .clock span{color:var(--muted)}
 .volume-label{font:12px var(--mono);color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:100px}
 .norway input[type=range]{accent-color:var(--gold);padding:0;margin:0;border:0}
@@ -44,7 +44,7 @@
 .waveform-wrap:focus-within{outline:2px solid var(--gold);outline-offset:6px}
 .waveform-caption{display:flex;align-items:center;justify-content:space-between;gap:14px;font:12px var(--mono);color:var(--muted);margin-top:12px}
 .waveform-caption p{font:13px Arial,sans-serif;text-align:center;margin:0}
-.player-status{font-size:14px;color:var(--gold);line-height:1.6;margin:16px 0}
+.player-status{font-size:14px;color:var(--accent-text);line-height:1.6;margin:16px 0}
 .player-status a{text-decoration:underline}
 .norway footer{font-size:12px;line-height:1.6;border-top:1px solid var(--line);padding-top:22px;flex-wrap:wrap}
 @media(min-width:1500px){.listening-page{width:min(1400px,calc(100% - 100px))}}
@@ -67,18 +67,18 @@
 .close-track-popup:hover{color:var(--gold)}
 .profile-track-heading{padding:18px 56px 16px 22px}
 .track-popup h3{font-size:16px;font-weight:400;line-height:1.5;margin:0;overflow-wrap:anywhere;color:#b8c5d0}
-.track-popup .eyebrow{color:var(--gold);font-size:12px;margin-bottom:6px}
+.track-popup .eyebrow{color:var(--accent-text);font-size:12px;margin-bottom:6px}
 .profile-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 18px 8px 22px;border-top:1px solid #34424d;border-bottom:1px solid #34424d}
 .profile-source{margin:0;color:var(--muted);font:11px/1.6 var(--mono);letter-spacing:.08em}
-.profile-source span{display:block;color:var(--gold);font:15px/1.5 Arial,sans-serif;letter-spacing:0}
+.profile-source span{display:block;color:var(--accent-text);font:15px/1.5 Arial,sans-serif;letter-spacing:0}
 #open-ghost-profile{font-size:24px;color:var(--gold);min-width:36px;height:36px;display:grid;place-items:center}
 .profile-choices{padding:12px 22px;display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid #34424d}
 .profile-choices[hidden]{display:none}
 .profile-choices button{font:13px Arial,sans-serif;border:1px solid #536675;border-radius:20px;min-height:36px;padding:8px 14px;background:transparent;color:var(--muted)}
-.profile-choices button[aria-pressed=true]{color:var(--gold);border-color:var(--gold);background:#c9a76b14}
+.profile-choices button[aria-pressed=true]{color:var(--accent-text);border-color:var(--gold);background:#c9a76b14}
 .ghost-profile{display:block;width:100%;height:clamp(480px,68vh,740px);border:0;background:#0b141d;color-scheme:dark}
 .profile-track-footer{padding:12px 22px;border-top:1px solid #34424d}
 .play-track{border:1px solid #536675;border-radius:22px;min-height:42px;padding:9px 16px;font:12px var(--mono);color:#e4ebf2;background:transparent}
-.play-track:hover{border-color:var(--gold);color:var(--gold)}
+.play-track:hover{border-color:var(--gold);color:var(--accent-text)}
 .play-track:disabled{opacity:.5;cursor:default}
 @media(max-width:600px){.profile-track-heading{padding:16px 50px 14px 16px}.track-popup h3{font-size:14px}.profile-toolbar{padding-left:16px;padding-right:10px}.profile-choices,.profile-track-footer{padding-left:16px;padding-right:16px}.ghost-profile{height:560px;height:68svh;min-height:420px}}
