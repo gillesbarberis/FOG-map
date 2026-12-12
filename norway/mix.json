@@ -24,7 +24,7 @@
     {
       "id": 2,
       "artist": "Gilles Barberis",
-      "title": "Mèniére n.5",
+      "title": "Ménière n.5",
       "status": "Unreleased",
       "releaseUrl": null,
       "producers": [
@@ -87,7 +87,8 @@
       "credits": "",
       "start": 1284.23303,
       "end": 1713.091568,
-      "lane": 1
+      "lane": 1,
+      "releaseNote": "Forthcoming on Melifera"
     },
     {
       "id": 6,
@@ -104,7 +105,8 @@
       "credits": "",
       "start": 1630.225043,
       "end": 2047.412947,
-      "lane": 2
+      "lane": 2,
+      "releaseNote": "Oslated"
     },
     {
       "id": 7,
@@ -121,7 +123,8 @@
       "credits": "",
       "start": 1995.000049,
       "end": 2392.839264,
-      "lane": 0
+      "lane": 0,
+      "releaseNote": "Northallsen Records"
     },
     {
       "id": 8,
@@ -210,7 +213,8 @@
       "credits": "",
       "start": 3600.033616,
       "end": 3959.555816,
-      "lane": 2
+      "lane": 2,
+      "releaseNote": "Rhythm Büro"
     },
     {
       "id": 13,
@@ -227,7 +231,8 @@
       "credits": "",
       "start": 3886.266789,
       "end": 4248.373468,
-      "lane": 0
+      "lane": 0,
+      "releaseNote": "Self-released"
     },
     {
       "id": 14,
@@ -250,7 +255,7 @@
       "id": 15,
       "artist": "Abo Abo",
       "title": "Eon",
-      "status": "Forthcoming on DE RIO",
+      "status": "Forthcoming on DE RIO · 2027",
       "releaseUrl": null,
       "producers": [
         {
@@ -261,13 +266,14 @@
       "credits": "",
       "start": 4482.270094,
       "end": 4773.811431,
-      "lane": 2
+      "lane": 2,
+      "releaseNote": "Forthcoming 2027"
     },
     {
       "id": 16,
       "artist": "Zuma Studio",
       "title": "Unity SQ",
-      "status": "Forthcoming on E2E8",
+      "status": "Forthcoming on E2E8 Records",
       "releaseUrl": null,
       "producers": [
         {
@@ -278,7 +284,8 @@
       "credits": "Gilles Barberis & Lizard",
       "start": 4729.32746,
       "end": 5189.550954,
-      "lane": 0
+      "lane": 0,
+      "releaseNote": "Forthcoming on E2E8 Records"
     }
   ],
   "audioSha256": "d1ad857a5f14af39c11afabbaeb2b441e883a4f72304941535686532fb496e39",

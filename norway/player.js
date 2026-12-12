@@ -73,7 +73,8 @@ function openTrackInfo(track, button) {
   document.querySelectorAll('.track-dot').forEach(dot => dot.setAttribute('aria-expanded', String(dot === button)));
   selectedTrack = track;
   $('track-info-time').textContent = formatTime(track.start);
-  $('track-info-title').textContent = `${track.artist} — ${track.title}`;
+  const artistCredit = track.credits ? `${track.artist} (${track.credits})` : track.artist;
+  $('track-info-title').textContent = `${artistCredit} – ${track.title}${track.releaseNote ? ` [${track.releaseNote}]` : ''}`;
   $('profile-choices').replaceChildren();
   $('profile-choices').hidden = track.producers.length < 2;
   track.producers.forEach((producer, index) => {

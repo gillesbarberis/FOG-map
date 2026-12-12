@@ -14,7 +14,7 @@ test('all sixteen confirmed credits keep their order and cue points', () => {
   }
   assert.equal(mix.tracks[8].title, 'ID');
   assert.equal(mix.tracks[4].status, 'Forthcoming on Melifera');
-  assert.equal(mix.tracks[14].status, 'Forthcoming on DE RIO');
+  assert.equal(mix.tracks[14].status, 'Forthcoming on DE RIO · 2027');
 });
 test('crossfades keep both producers active and Unity SQ stays one continuous credit', () => {
   assert.deepEqual(activeTracks(mix.tracks, 400).map(t=>t.id), [1,2]);
