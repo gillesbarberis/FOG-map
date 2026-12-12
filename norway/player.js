@@ -152,10 +152,14 @@ function showError(message) {
 }
 function playAudio() {
   status.hidden = true;
+  if (audio.error) {
+    pendingSeek = pendingSeek ?? audio.currentTime;
+    audio.load();
+  }
   audio.play().catch(error => {
     if (error.name === 'AbortError') return;
     if (error.name === 'NotAllowedError') showError('Press play to start listening.');
-    else showError('The audio could not load. Check your connection and try again.');
+    else showError('The audio could not load. Press play to retry.');
   });
 }
 function seekTo(seconds, shouldPlay = false) {
@@ -173,7 +177,7 @@ function updateTransport() {
   play.setAttribute('aria-pressed', String(playing));
   play.setAttribute('aria-label', playing ? 'Pause mix' : 'Play mix');
   $('play-icon').setAttribute('d', playing ? 'M6 5h4v14H6zm8 0h4v14h-4z' : 'M8 5v14l11-7z');
-  $('play-state').textContent = audio.ended ? 'END OF MIX' : playing ? 'NOW LISTENING' : audio.currentTime > 0 ? 'PAUSED' : 'READY TO LISTEN';
+  $('play-state').textContent = audio.ended ? 'END OF MIX' : playing ? (audio.readyState >= 3 ? 'NOW LISTENING' : 'LOADING AUDIO') : audio.currentTime > 0 ? 'PAUSED' : 'READY TO LISTEN';
 }
 play.addEventListener('click', () => {
   if (!audio.paused) audio.pause();
@@ -186,7 +190,11 @@ audio.addEventListener('loadedmetadata', () => {
 audio.addEventListener('timeupdate', () => { if (!scrubbing) update(); });
 audio.addEventListener('seeking', () => { if (!scrubbing) update(); });
 ['play', 'pause', 'ended'].forEach(event => audio.addEventListener(event, updateTransport));
-audio.addEventListener('error', () => showError('The audio could not load. Check your connection and try again.'));
+audio.addEventListener('error', () => {
+  updateTransport();
+  $('play-state').textContent = 'AUDIO UNAVAILABLE';
+  showError('The audio could not load. Press play to retry.');
+});
 audio.addEventListener('waiting', () => { $('play-state').textContent = 'BUFFERING'; });
 audio.addEventListener('playing', updateTransport);
 seek.addEventListener('input', () => { scrubbing = true; update(Number(seek.value)); });

@@ -1,7 +1,7 @@
 {
   "title": "FOG Norway × Ghost Collective",
   "duration": 5189.592,
-  "audioUrl": "https://github.com/gillesbarberis/FOG-map/releases/download/fog-norway-audio/fog_norway.mp3",
+  "audioUrl": "./audio/fog_norway.mp3",
   "audioBytes": 207583680,
   "tracks": [
     {
@@ -281,5 +281,6 @@
       "lane": 0
     }
   ],
-  "audioSha256": "d1ad857a5f14af39c11afabbaeb2b441e883a4f72304941535686532fb496e39"
+  "audioSha256": "d1ad857a5f14af39c11afabbaeb2b441e883a4f72304941535686532fb496e39",
+  "audioDownloadUrl": "https://github.com/gillesbarberis/FOG-map/releases/download/fog-norway-audio/fog_norway.mp3"
 }
